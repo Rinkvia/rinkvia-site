@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rinkvia — le passeport des fans de hockey</title>
+<meta name="description" content="Rinkvia : collectionne un timbre pour chaque patinoire visitée, gagne des badges et pars à la découverte du hockey suisse.">
+<style>
+:root{--night:#0A1E3D;--blue:#165BCE;--ice:#DCEFFC;--white:#FFFFFF;--red:#E62D3D;--gold:#D4AF37}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--night);color:var(--white);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;display:flex;flex-direction:column}
+main{flex:1;max-width:720px;margin:0 auto;padding:56px 16px 32px;display:flex;flex-direction:column;gap:20px}
+img{width:min(320px,80vw);height:auto}
+.kicker{color:var(--gold);font-weight:800;letter-spacing:3px;text-transform:uppercase;font-size:13px;margin:16px 0 0}
+h1{font-size:clamp(28px,6vw,40px);line-height:1.15;margin:0}
+p{color:var(--ice);margin:0}
+ul{margin:0;padding-left:20px;color:var(--ice)}
+.soon{display:inline-block;border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:6px 14px;font-weight:700;font-size:14px;width:fit-content}
+footer{max-width:720px;margin:0 auto;width:100%;padding:24px 16px 40px;color:#b9cde3;font-size:14px;border-top:1px solid #1d3558}
+a{color:var(--ice)}
+</style>
+</head>
+<body>
+<main>
+  <img src="/rinkvia-logo.png" alt="Rinkvia">
+  <p class="kicker">My Swiss Ice Tour</p>
+  <h1>Le passeport numérique des fans de hockey sur glace.</h1>
+  <p>Un timbre pour chaque patinoire visitée, des badges à débloquer, la carte de tes cantons qui se colorie au fil de tes matchs, et toutes les infos pratiques pour t'y rendre.</p>
+  <ul>
+    <li>Toutes les patinoires de Suisse sur une carte</li>
+    <li>Ton passeport, canton par canton et saison par saison</li>
+    <li>Des badges et des expéditions à travers le pays</li>
+  </ul>
+  <span class="soon">Bientôt sur iPhone et Android</span>
+  <p>Contact : <a href="mailto:hello@rinkvia.com">hello@rinkvia.com</a></p>
+</main>
+<footer>
+  <a href="/confidentialite/">Politique de confidentialité</a> · <a href="/conditions/">Conditions d'utilisation</a><br>
+  © Rinkvia · Patinoires : © les contributeurs d'OpenStreetMap
+</footer>
+</body>
+</html>
