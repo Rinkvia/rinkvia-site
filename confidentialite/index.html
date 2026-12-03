@@ -61,16 +61,43 @@ Contact pour toute question sur vos données : <strong>hello@rinkvia.com</strong
 <td>Fonction « Mes amis »</td>
 <td>Non (seulement si vous l'utilisez)</td>
 </tr>
+<tr>
+<td>Les cœurs (« j'aime ») que vous donnez dans le fil « Dans les tribunes », et votre choix « Montrer mon activité à mes amis »</td>
+<td>Fil d'amis</td>
+<td>Non (seulement si vous l'utilisez)</td>
+</tr>
+<tr>
+<td>Votre maillot (couleurs et numéro choisis dans l'app, aucune image envoyée)</td>
+<td>Avatar visible par vous et vos amis</td>
+<td>Non</td>
+</tr>
+<tr>
+<td>Votre code d'invitation (code aléatoire, sans lien avec votre pseudo)</td>
+<td>Lien « Inviter un ami » : la personne qui l'ouvre devient votre ami</td>
+<td>Non (créé seulement si vous invitez)</td>
+</tr>
+<tr>
+<td>Vos signalements (personne signalée, motif, date)</td>
+<td>Modération, protection des fans</td>
+<td>Non (seulement si vous signalez)</td>
+</tr>
+<tr>
+<td>Les <strong>jours</strong> où vous ouvrez l'application (une date par jour, sans heure, sans écran, sans position)</td>
+<td>Savoir si les fans reviennent, pour améliorer l'app</td>
+<td>Automatique</td>
+</tr>
 </tbody>
 </table>
 <p><strong>Votre position (seulement si vous l'autorisez) :</strong> lorsque vous appuyez sur « Trouver ma patinoire » ou que vous faites un check-in pour un match du jour, l'application demande <strong>une seule fois</strong> la position de votre téléphone. Elle sert uniquement à trouver la patinoire la plus proche et à confirmer que vous êtes sur place (« vérifié sur place ») : le serveur calcule la distance avec la patinoire puis <strong>oublie immédiatement les coordonnées</strong>. Seul le résultat (vérifié : oui ou non) est enregistré avec votre match. Aucun suivi, jamais en arrière-plan, jamais de position enregistrée. Si vous refusez, tout fonctionne : le match est enregistré comme souvenir.</p>
 <p><strong>Nous ne collectons pas :</strong> de position enregistrée ni d'historique de vos déplacements (l'itinéraire « Y aller » est calculé par Apple Plans ou Google Maps), vos contacts, ni de données de paiement.</p>
 <p><strong>Vos photos de match (seulement si vous en ajoutez) :</strong> une photo par match, choisie ou prise par vous, réduite et compressée sur votre téléphone, puis conservée dans un espace de stockage privé (Supabase, Zurich). Vous seul pouvez la voir : vos amis n'y ont jamais accès. Vous pouvez la retirer à tout moment ; elle est supprimée avec votre compte.</p>
-<p><strong>Aucune publicité, aucun traceur publicitaire, aucune revente de données.</strong> L'application n'utilise à ce jour aucun outil d'analyse d'audience. Si un outil de mesure d'audience ou de suivi des plantages est ajouté un jour, cette politique sera mise à jour avant son activation.</p>
+<p><strong>Aucune publicité, aucun traceur publicitaire, aucune revente de données.</strong> L'application n'utilise <strong>aucun outil d'analyse d'un tiers</strong> (pas de Google Analytics, pas de Facebook, pas d'identifiant publicitaire).</p>
+<p><strong>Mesure d'usage et erreurs (outil interne).</strong> Pour savoir si l'application plaît, nous enregistrons uniquement <strong>les jours</strong> où vous l'ouvrez (une ligne par jour). Seul le responsable voit des totaux (combien de fans reviennent après 1, 7 et 30 jours). Si un écran de l'application plante, un <strong>rapport technique anonyme</strong> est envoyé (message d'erreur, version de l'app, iPhone ou Android) : il ne contient ni votre identifiant, ni votre e-mail, ni votre pseudo, et sert uniquement à corriger le problème. Les rapports d'erreur sont effacés après 90 jours.</p>
 <h2>3. Qui peut voir vos données ?</h2>
 <ul>
 <li><strong>Par défaut, vous seul.</strong> Vos matchs, votre profil, vos badges et vos statistiques sont privés : la base de données refuse techniquement leur lecture par tout autre utilisateur (règles de sécurité au niveau de chaque ligne).</li>
-<li><strong>Vos amis, uniquement si vous les acceptez.</strong> Une personne qui connaît votre pseudo peut vous envoyer une demande d'ami ; elle ne voit rien de votre passeport tant que vous n'avez pas accepté. Une fois la demande acceptée, vos amis voient votre pseudo et nom affiché, vos timbres, votre carte, vos badges, vos statistiques et la liste de vos matchs (patinoire, date, équipes, score, prolongation / tirs au but). <strong>Ils ne voient jamais</strong> vos notes personnelles, votre moyen de transport, vos photos ni votre adresse e-mail. Vous pouvez à tout moment retirer un ami ou bloquer une personne : elle ne voit alors plus rien et ne peut plus vous envoyer de demande (elle n'en est pas avertie).</li>
+<li><strong>Vos amis, uniquement si vous les acceptez.</strong> Une personne qui connaît votre pseudo peut vous envoyer une demande d'ami ; elle ne voit rien de votre passeport tant que vous n'avez pas accepté. Une fois la demande acceptée, vos amis voient votre pseudo et nom affiché, vos timbres, votre carte, vos badges, vos statistiques et la liste de vos matchs (patinoire, date, équipes, score, prolongation / tirs au but). <strong>Ils ne voient jamais</strong> vos notes personnelles, votre moyen de transport, vos photos ni votre adresse e-mail. Vous pouvez à tout moment retirer un ami ou bloquer une personne : elle ne voit alors plus rien et ne peut plus vous envoyer de demande (elle n'en est pas avertie). Vous pouvez aussi <strong>signaler</strong> une personne (pseudo inapproprié, harcèlement, spam) : elle est bloquée immédiatement et le signalement est examiné par le responsable sous 48 heures ; la personne signalée n'est pas informée de l'identité de l'auteur du signalement. <strong>Lien d'invitation :</strong> si vous partagez votre lien « Inviter un ami », la personne qui l'ouvre devient directement votre ami ; vous pouvez créer un nouveau lien à tout moment, l'ancien ne marche alors plus.</li>
+<li><strong>Le fil « Dans les tribunes ».</strong> Sur l'accueil, vos amis voient vos check-ins <strong>vérifiés sur place</strong> (patinoire et date) et les badges qu'ils ont débloqués, ainsi que les soirées où vous étiez à la même patinoire le même jour. Ils peuvent y mettre un cœur ; vous voyez le nombre de cœurs. Les souvenirs ajoutés après coup, vos notes, vos photos et vos scores n'y apparaissent jamais. Vous pouvez désactiver « Montrer mon activité à mes amis » dans « Mes amis » : plus rien de vous n'apparaît alors dans leur fil.</li>
 <li><strong>Ce que vous partagez vous-même :</strong> l'image « My Swiss Ice Tour » est créée sur votre téléphone et n'est envoyée qu'aux personnes ou applications que vous choisissez.</li>
 <li><strong>Nos prestataires techniques</strong> (sous-traitants), uniquement pour faire fonctionner le service :</li>
 <li><strong>Supabase Inc.</strong> — hébergement de la base de données et des comptes. Les données sont hébergées <strong>en Suisse (centre de données de Zurich, région eu-central-2)</strong>.</li>
@@ -83,11 +110,11 @@ Contact pour toute question sur vos données : <strong>hello@rinkvia.com</strong
 <h2>5. Combien de temps gardons-nous vos données ?</h2>
 <ul>
 <li>Tant que votre compte existe.</li>
-<li><strong>Suppression du compte :</strong> depuis l'application (Profil &gt; Mon compte &gt; Supprimer mon compte). Votre compte, votre profil, vos matchs et vos badges sont alors <strong>effacés définitivement et immédiatement</strong> de la base de données.</li>
+<li><strong>Suppression du compte :</strong> depuis l'application (Profil &gt; Mon compte &gt; Supprimer mon compte). Votre compte, votre profil, vos matchs, vos badges, vos amis, votre code d'invitation, vos signalements et les jours d'ouverture de l'app sont alors <strong>effacés définitivement et immédiatement</strong> de la base de données.</li>
 <li>Les sauvegardes techniques de notre hébergeur peuvent conserver une copie pendant une durée limitée avant d'être écrasées.</li>
 </ul>
 <h2>6. Données gardées sur votre téléphone</h2>
-<p>Pour fonctionner sans réseau (patinoires mal couvertes), l'application garde sur votre téléphone une copie de vos derniers écrans (passeport, badges, patinoires) et votre session de connexion. Cette copie est <strong>effacée à la déconnexion</strong>.</p>
+<p>Pour fonctionner sans réseau (patinoires mal couvertes), l'application garde sur votre téléphone une copie de vos derniers écrans (passeport, badges, patinoires) et votre session de connexion. Cette copie est <strong>effacée à la déconnexion</strong>. Si vous faites un check-in <strong>sans réseau</strong>, le match (et, pour un match du jour, la position prise à la patinoire) est gardé sur votre téléphone jusqu'à son envoi automatique dès que le réseau revient (au plus 3 jours) ; la position sert uniquement à la vérification « sur place » puis est oubliée comme décrit plus haut.</p>
 <h2>7. Vos droits</h2>
 <p>Vous pouvez à tout moment :
 - <strong>accéder à vos données et les récupérer</strong> : Profil &gt; Mon compte &gt; Exporter mes données (fichier complet) ;

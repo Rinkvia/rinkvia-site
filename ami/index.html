@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Rinkvia — Invitation</title>
+<meta property="og:title" content="Rejoins-moi sur Rinkvia">
+<meta property="og:description" content="Le passeport numérique des fans de hockey. Explore. Collect. Remember.">
+<meta property="og:image" content="https://rinkvia.com/rinkvia-logo.png">
+<style>
+:root{--night:#0A1E3D;--blue:#165BCE;--ice:#DCEFFC;--white:#FFFFFF;--gold:#D4AF37}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--night);color:var(--white);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;display:flex;flex-direction:column}
+main{flex:1;max-width:520px;margin:0 auto;padding:48px 16px 32px;display:flex;flex-direction:column;gap:18px;text-align:center;align-items:center}
+img{width:min(220px,60vw);height:auto}
+.kicker{color:var(--gold);font-weight:800;letter-spacing:3px;text-transform:uppercase;font-size:13px;margin:0}
+h1{font-size:clamp(26px,6vw,34px);line-height:1.2;margin:0}
+p{color:var(--ice);margin:0}
+.btn{display:block;width:100%;background:var(--blue);color:var(--white);text-decoration:none;font-weight:700;border-radius:12px;padding:15px 16px;font-size:18px}
+.quiet{display:block;width:100%;border:1.5px solid var(--ice);color:var(--white);text-decoration:none;border-radius:12px;padding:13px 16px}
+.small{font-size:14px;color:#b9cde3}
+</style>
+</head>
+<body>
+<main>
+  <img src="/rinkvia-logo.png" alt="Rinkvia">
+  <p class="kicker">Explore. Collect. Remember.</p>
+  <h1 data-i18n="title">Un ami t’invite sur Rinkvia</h1>
+  <p data-i18n="body">Ouvre l’invitation dans l’app : vous serez amis en un tap et tu verras ses timbres, ses badges et ses matchs.</p>
+  <a class="btn" id="open" href="#" data-i18n="open">Ouvrir dans Rinkvia</a>
+  <a class="quiet" id="store" href="/" data-i18n="get">Je n’ai pas encore l’app</a>
+  <p class="small" data-i18n="later">Après l’installation, reviens sur ce lien et touche « Ouvrir dans Rinkvia ».</p>
+</main>
+<script>
+(function () {
+  var c = (new URLSearchParams(location.search).get('c') || '').toLowerCase();
+  var ok = /^[a-z0-9]{12}$/.test(c);
+  var open = document.getElementById('open');
+  if (ok) { open.href = 'rinkvia://ami/' + c; } else { open.style.display = 'none'; }
+  var ua = navigator.userAgent || '';
+  var store = document.getElementById('store');
+  // store links are added at launch (4 January 2027); until then the home page explains the app
+  if (/iPhone|iPad|iPod/.test(ua) && window.RINKVIA_IOS) store.href = window.RINKVIA_IOS;
+  if (/Android/.test(ua) && window.RINKVIA_ANDROID) store.href = window.RINKVIA_ANDROID;
+  var lang = (navigator.language || 'fr').slice(0, 2);
+  var T = {
+    en: { title: 'A friend invites you to Rinkvia', body: 'Open the invitation in the app: you become friends in one tap and see their stamps, badges and games.',
+          open: 'Open in Rinkvia', get: 'I don’t have the app yet', later: 'After installing, come back to this link and tap “Open in Rinkvia”.' },
+    de: { title: 'Ein Freund lädt dich zu Rinkvia ein', body: 'Öffne die Einladung in der App: ihr seid mit einem Tipp befreundet und du siehst seine Marken, Abzeichen und Spiele.',
+          open: 'In Rinkvia öffnen', get: 'Ich habe die App noch nicht', later: 'Komm nach der Installation auf diesen Link zurück und tippe auf „In Rinkvia öffnen“.' }
+  }[lang];
+  if (T) { document.documentElement.lang = lang; document.querySelectorAll('[data-i18n]').forEach(function (e) { e.textContent = T[e.getAttribute('data-i18n')]; }); }
+})();
+</script>
+</body>
+</html>
