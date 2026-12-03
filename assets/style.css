@@ -50,4 +50,14 @@ footer a{color:var(--ice-2)}
 .bar .logo img{height:52px}
 /* home: the big logo is in the hero, the bar shows only the links */
 .home .bar .logo{visibility:hidden}
-@media (max-width:520px){.home .bar{display:none}.hero{padding-top:28px}}
+@media (max-width:520px){.home .bar{padding-bottom:0}.home .bar .logo{display:none}.home .bar .links{margin-left:auto}.hero{padding-top:28px}}
+/* language switcher: always visible, also on phones (the page links are hidden there) */
+.bar .links{display:flex;align-items:center;gap:20px}
+.langs{display:flex;gap:2px;font-size:13px;font-weight:600;letter-spacing:.5px}
+.langs a,.langs span{padding:4px 6px;border-radius:8px;text-decoration:none;color:var(--ice-2)}
+.langs a:hover{color:var(--white)}
+.langs [aria-current]{color:var(--white);background:var(--card);border:1px solid var(--card-line)}
+/* App Store button (text button, no Apple badge artwork) + Android note */
+.store{display:flex;flex-direction:column;align-items:center;gap:10px}
+.hero .store .store-btn{align-self:center;display:inline-flex;padding:16px 28px}
+.store-note{font-size:14px}

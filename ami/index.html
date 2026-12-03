@@ -19,7 +19,7 @@
 <div class="top"></div>
 <header class="bar">
   <a class="logo" href="/" aria-label="Rinkvia"><img src="/assets/rinkvia-wordmark.svg" alt="Rinkvia"></a>
-  <nav><a href="/confidentialite/">Confidentialité</a><a href="/conditions/">Conditions</a><a href="mailto:hello@rinkvia.com">Contact</a><a href="/it/" lang="it" hreflang="it">IT</a></nav>
+  <div class="links"><nav><a href="/confidentialite/">Confidentialité</a><a href="/conditions/">Conditions</a><a href="mailto:hello@rinkvia.com">Contact</a></nav><div class="langs" role="navigation" aria-label="Langue"><span lang="fr" aria-current="page">FR</span><a href="/en/" lang="en" hreflang="en">EN</a><a href="/de/" lang="de" hreflang="de">DE</a><a href="/it/" lang="it" hreflang="it">IT</a></div></div>
 </header>
 <main class="narrow"><section class="hero">
   <img class="wordmark" src="/assets/rinkvia-wordmark.svg" alt="Rinkvia">
@@ -39,9 +39,10 @@
   if (ok) { open.href = 'rinkvia://ami/' + c; } else { open.style.display = 'none'; }
   var ua = navigator.userAgent || '';
   var store = document.getElementById('store');
-  // store links are added at launch (4 January 2027); until then the home page explains the app
-  if (/iPhone|iPad|iPod/.test(ua) && window.RINKVIA_IOS) store.href = window.RINKVIA_IOS;
-  if (/Android/.test(ua) && window.RINKVIA_ANDROID) store.href = window.RINKVIA_ANDROID;
+  // iPhone: App Store; Android link added when the app is on Google Play (until then the home page explains the app)
+  var IOS = 'https://apps.apple.com/app/rinkvia-passeport-hockey/id6841175644', ANDROID = '';
+  if (/iPhone|iPad|iPod/.test(ua)) store.href = IOS;
+  if (/Android/.test(ua) && ANDROID) store.href = ANDROID;
   var lang = (navigator.language || 'fr').slice(0, 2);
   var T = {
     en: { title: 'A friend invites you to Rinkvia', body: 'Open the invitation in the app: you become friends in one tap and see their stamps, badges and games.',
