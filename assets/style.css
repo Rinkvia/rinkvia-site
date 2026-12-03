@@ -1,0 +1,53 @@
+/* rinkvia.com — same colours as the app in dark mode (brand guidelines v1.0). Fonts self-hosted: no request to Google. */
+@font-face{font-family:Manrope;font-weight:800;font-display:swap;src:url(/assets/fonts/manrope-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(/assets/fonts/inter-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:600;font-display:swap;src:url(/assets/fonts/inter-latin-600-normal.woff2) format("woff2")}
+:root{--night:#0A1E3D;--night-2:#0d2650;--blue:#165BCE;--ice:#DCEFFC;--ice-2:rgba(220,239,252,.78);--white:#FFFFFF;--red:#E62D3D;--gold:#D4AF37;
+  --card:rgba(255,255,255,.07);--card-line:rgba(255,255,255,.12);--featured:rgba(22,91,206,.35);color-scheme:dark}
+*{box-sizing:border-box}
+html{background:var(--night)}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;color:var(--white);font:17px/1.6 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  background:radial-gradient(120% 70% at 50% -10%,rgba(22,91,206,.55) 0%,rgba(22,91,206,.18) 45%,transparent 70%),var(--night);background-attachment:fixed}
+a{color:var(--ice)}
+.top{border-top:4px solid var(--red)}
+.bar{max-width:960px;width:100%;margin:0 auto;padding:18px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.bar .logo img{height:44px;width:auto;display:block}
+.bar nav{display:flex;gap:16px;font-size:15px}
+.bar nav a{text-decoration:none;color:var(--ice-2)}.bar nav a:hover{color:var(--white)}
+main{flex:1;max-width:960px;width:100%;margin:0 auto;padding:16px 16px 48px}
+.kicker{color:var(--gold);font:800 13px/1.4 Manrope,Inter,sans-serif;letter-spacing:3px;text-transform:uppercase;margin:0}
+h1,h2,h3{font-family:Manrope,Inter,sans-serif;font-weight:800;margin:0}
+h1{font-size:clamp(30px,6vw,48px);line-height:1.1}
+.muted{color:var(--ice-2)}
+.hero{display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px;padding:40px 0 24px}
+.hero .wordmark{width:min(420px,78vw);height:auto}
+.hero p{max-width:620px;margin:0}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--gold);color:var(--gold);border-radius:999px;padding:8px 16px;font-weight:600;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:28px}
+.card{background:var(--card);border:1px solid var(--card-line);border-radius:18px;padding:20px}
+.card.featured{background:var(--featured);border-color:rgba(220,239,252,.18)}
+.card h3{font-size:19px;margin:10px 0 4px}.card p{margin:0;color:var(--ice-2);font-size:15.5px}
+.icon{width:42px;height:42px;border-radius:12px;background:rgba(22,91,206,.45);display:flex;align-items:center;justify-content:center}
+.btn{display:block;text-align:center;background:var(--blue);color:var(--white);text-decoration:none;font:800 18px/1 Manrope,Inter,sans-serif;border-radius:14px;padding:17px 16px}
+.btn.quiet{background:transparent;border:1.5px solid var(--ice-2);font-weight:600}
+.narrow{max-width:520px;margin:0 auto}
+footer{border-top:1px solid var(--card-line)}
+footer .in{max-width:960px;margin:0 auto;padding:22px 16px 36px;color:var(--ice-2);font-size:14px;display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:space-between}
+footer a{color:var(--ice-2)}
+/* legal pages */
+.legal{max-width:780px}
+.legal h1{font-size:clamp(26px,5vw,34px);margin:8px 0 6px}
+.legal h2{font-size:20px;margin:34px 0 8px;color:var(--white)}
+.legal p,.legal li{color:var(--ice)}
+.legal strong{color:var(--white)}
+.legal table{border-collapse:collapse;width:100%;font-size:14.5px;display:block;overflow-x:auto;background:var(--card);border-radius:12px}
+.legal th,.legal td{border:1px solid var(--card-line);padding:9px;text-align:left;vertical-align:top}
+.legal th{color:var(--gold);font-family:Manrope,Inter,sans-serif}
+@media (max-width:520px){.bar nav{display:none}.bar .logo img{height:38px}}
+.hero .btn{align-self:stretch}
+.grid{grid-template-columns:repeat(2,1fr)}
+@media (max-width:640px){.grid{grid-template-columns:1fr}}
+.bar .logo img{height:52px}
+/* home: the big logo is in the hero, the bar shows only the links */
+.home .bar .logo{visibility:hidden}
+@media (max-width:520px){.home .bar{display:none}.hero{padding-top:28px}}

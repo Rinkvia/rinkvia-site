@@ -3,35 +3,34 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0A1E3D">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/style.css">
 <meta name="robots" content="noindex">
 <title>Rinkvia — Invitation</title>
 <meta property="og:title" content="Rejoins-moi sur Rinkvia">
 <meta property="og:description" content="Le passeport numérique des fans de hockey. Explore. Collect. Remember.">
-<meta property="og:image" content="https://rinkvia.com/rinkvia-logo.png">
-<style>
-:root{--night:#0A1E3D;--blue:#165BCE;--ice:#DCEFFC;--white:#FFFFFF;--gold:#D4AF37}
-*{box-sizing:border-box}
-body{margin:0;min-height:100vh;background:var(--night);color:var(--white);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;display:flex;flex-direction:column}
-main{flex:1;max-width:520px;margin:0 auto;padding:48px 16px 32px;display:flex;flex-direction:column;gap:18px;text-align:center;align-items:center}
-img{width:min(220px,60vw);height:auto}
-.kicker{color:var(--gold);font-weight:800;letter-spacing:3px;text-transform:uppercase;font-size:13px;margin:0}
-h1{font-size:clamp(26px,6vw,34px);line-height:1.2;margin:0}
-p{color:var(--ice);margin:0}
-.btn{display:block;width:100%;background:var(--blue);color:var(--white);text-decoration:none;font-weight:700;border-radius:12px;padding:15px 16px;font-size:18px}
-.quiet{display:block;width:100%;border:1.5px solid var(--ice);color:var(--white);text-decoration:none;border-radius:12px;padding:13px 16px}
-.small{font-size:14px;color:#b9cde3}
-</style>
+<meta property="og:image" content="https://rinkvia.com/assets/og-image-1200x630.png">
+
 </head>
-<body>
-<main>
-  <img src="/rinkvia-logo.png" alt="Rinkvia">
+<body class="home">
+<div class="top"></div>
+<header class="bar">
+  <a class="logo" href="/" aria-label="Rinkvia"><img src="/assets/rinkvia-wordmark.svg" alt="Rinkvia"></a>
+  <nav><a href="/confidentialite/">Confidentialité</a><a href="/conditions/">Conditions</a><a href="mailto:hello@rinkvia.com">Contact</a></nav>
+</header>
+<main class="narrow"><section class="hero">
+  <img class="wordmark" src="/assets/rinkvia-wordmark.svg" alt="Rinkvia">
   <p class="kicker">Explore. Collect. Remember.</p>
   <h1 data-i18n="title">Un ami t’invite sur Rinkvia</h1>
   <p data-i18n="body">Ouvre l’invitation dans l’app : vous serez amis en un tap et tu verras ses timbres, ses badges et ses matchs.</p>
   <a class="btn" id="open" href="#" data-i18n="open">Ouvrir dans Rinkvia</a>
-  <a class="quiet" id="store" href="/" data-i18n="get">Je n’ai pas encore l’app</a>
-  <p class="small" data-i18n="later">Après l’installation, reviens sur ce lien et touche « Ouvrir dans Rinkvia ».</p>
-</main>
+  <a class="btn quiet" id="store" href="/" data-i18n="get">Je n’ai pas encore l’app</a>
+  <p class="muted" style="font-size:14px" data-i18n="later">Après l’installation, reviens sur ce lien et touche « Ouvrir dans Rinkvia ».</p>
+</section></main>
+<footer><div class="in"><span>© Rinkvia · Explore. Collect. Remember.</span><span><a href="/confidentialite/">Politique de confidentialité</a> · <a href="/conditions/">Conditions d’utilisation</a> · <a href="mailto:hello@rinkvia.com">hello@rinkvia.com</a></span><span>Patinoires : © les contributeurs d’OpenStreetMap</span></div></footer>
 <script>
 (function () {
   var c = (new URLSearchParams(location.search).get('c') || '').toLowerCase();

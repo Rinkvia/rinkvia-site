@@ -3,40 +3,58 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Rinkvia — Explore. Collect. Remember.</title>
-<meta name="description" content="Rinkvia : collectionne un timbre pour chaque patinoire visitée, gagne des badges et pars à la découverte du hockey suisse.">
-<style>
-:root{--night:#0A1E3D;--blue:#165BCE;--ice:#DCEFFC;--white:#FFFFFF;--red:#E62D3D;--gold:#D4AF37}
-*{box-sizing:border-box}
-body{margin:0;min-height:100vh;background:var(--night);color:var(--white);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;display:flex;flex-direction:column}
-main{flex:1;max-width:720px;margin:0 auto;padding:56px 16px 32px;display:flex;flex-direction:column;gap:20px}
-img{width:min(320px,80vw);height:auto}
-.kicker{color:var(--gold);font-weight:800;letter-spacing:3px;text-transform:uppercase;font-size:13px;margin:16px 0 0}
-h1{font-size:clamp(28px,6vw,40px);line-height:1.15;margin:0}
-p{color:var(--ice);margin:0}
-ul{margin:0;padding-left:20px;color:var(--ice)}
-.soon{display:inline-block;border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:6px 14px;font-weight:700;font-size:14px;width:fit-content}
-footer{max-width:720px;margin:0 auto;width:100%;padding:24px 16px 40px;color:#b9cde3;font-size:14px;border-top:1px solid #1d3558}
-a{color:var(--ice)}
-</style>
+<meta name="theme-color" content="#0A1E3D">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/style.css">
+<title>Rinkvia — Le passeport numérique des fans de hockey</title>
+<meta name="description" content="Rinkvia : un timbre pour chaque patinoire visitée, des badges à débloquer et la carte de tes cantons qui se colorie au fil de tes matchs.">
+<meta property="og:title" content="Rinkvia — Explore. Collect. Remember.">
+<meta property="og:description" content="Le passeport numérique des fans de hockey sur glace.">
+<meta property="og:image" content="https://rinkvia.com/assets/og-image-1200x630.png">
 </head>
-<body>
+<body class="home">
+<div class="top"></div>
+<header class="bar">
+  <a class="logo" href="/" aria-label="Rinkvia"><img src="/assets/rinkvia-wordmark.svg" alt="Rinkvia"></a>
+  <nav><a href="/confidentialite/">Confidentialité</a><a href="/conditions/">Conditions</a><a href="mailto:hello@rinkvia.com">Contact</a></nav>
+</header>
 <main>
-  <img src="/rinkvia-logo.png" alt="Rinkvia">
-  <p class="kicker">Explore. Collect. Remember.</p>
-  <h1>Le passeport numérique des fans de hockey sur glace.</h1>
-  <p>Un timbre pour chaque patinoire visitée, des badges à débloquer, la carte de tes cantons qui se colorie au fil de tes matchs, et toutes les infos pratiques pour t'y rendre.</p>
-  <ul>
-    <li>Toutes les patinoires de Suisse sur une carte</li>
-    <li>Ton passeport, canton par canton et saison par saison</li>
-    <li>Des badges et des expéditions à travers le pays</li>
-  </ul>
-  <span class="soon">Bientôt sur iPhone et Android</span>
-  <p>Contact : <a href="mailto:hello@rinkvia.com">hello@rinkvia.com</a></p>
+  <section class="hero">
+    <img class="wordmark" src="/assets/rinkvia-wordmark.svg" alt="Rinkvia">
+    <p class="kicker">Explore. Collect. Remember.</p>
+    <h1>Le passeport numérique<br>des fans de hockey sur glace.</h1>
+    <p class="muted">Un timbre pour chaque patinoire visitée, des badges à débloquer, la carte de tes cantons qui se colorie au fil de tes matchs, et tes amis dans les tribunes.</p>
+    <span class="pill">Bientôt sur iPhone et Android</span>
+  </section>
+  <section class="grid" aria-label="Ce que fait Rinkvia">
+    <div class="card featured">
+      <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#DCEFFC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><circle cx="12" cy="12" r="4"/><path d="M4 8h-1M4 12h-1M4 16h-1M20 8h1M20 12h1M20 16h1"/></svg></div>
+      <h3>Un timbre par patinoire</h3>
+      <p>Fais ton check-in au match, vérifié sur place, et ton passeport se remplit, patinoire après patinoire.</p>
+    </div>
+    <div class="card">
+      <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg></div>
+      <h3>Des badges à débloquer</h3>
+      <p>Prolongations, voyages en transports publics, patinoires historiques : chaque match peut en débloquer un.</p>
+    </div>
+    <div class="card">
+      <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#DCEFFC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg></div>
+      <h3>Ta carte de la Suisse</h3>
+      <p>Toutes les patinoires du pays sur une carte, et tes cantons qui se colorient au fil de la saison.</p>
+    </div>
+    <div class="card">
+      <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#DCEFFC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.3"/><path d="M3 19.5c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c2.8.2 5 2 5 5.3"/></svg></div>
+      <h3>Tes amis dans les tribunes</h3>
+      <p>Vois les patinoires de tes amis, et retrouve les soirées passées à la même patinoire.</p>
+    </div>
+  </section>
+  <section class="hero" style="padding-top:36px">
+    <p class="muted">Gratuit · Données hébergées en Europe · Aucune publicité</p>
+    <p>Contact : <a href="mailto:hello@rinkvia.com">hello@rinkvia.com</a></p>
+  </section>
 </main>
-<footer>
-  <a href="/confidentialite/">Politique de confidentialité</a> · <a href="/conditions/">Conditions d'utilisation</a><br>
-  © Rinkvia · Patinoires : © les contributeurs d'OpenStreetMap
-</footer>
+<footer><div class="in"><span>© Rinkvia · Explore. Collect. Remember.</span><span><a href="/confidentialite/">Politique de confidentialité</a> · <a href="/conditions/">Conditions d’utilisation</a> · <a href="mailto:hello@rinkvia.com">hello@rinkvia.com</a></span><span>Patinoires : © les contributeurs d’OpenStreetMap</span></div></footer>
 </body>
 </html>
