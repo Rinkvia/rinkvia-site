@@ -19,7 +19,7 @@
 <div class="top"></div>
 <header class="bar">
   <a class="logo" href="/" aria-label="Rinkvia"><img src="/assets/rinkvia-wordmark.svg" alt="Rinkvia"></a>
-  <nav><a href="/confidentialite/">Confidentialité</a><a href="/conditions/">Conditions</a><a href="mailto:hello@rinkvia.com">Contact</a></nav>
+  <nav><a href="/confidentialite/">Confidentialité</a><a href="/conditions/">Conditions</a><a href="mailto:hello@rinkvia.com">Contact</a><a href="/it/" lang="it" hreflang="it">IT</a></nav>
 </header>
 <main class="narrow"><section class="hero">
   <img class="wordmark" src="/assets/rinkvia-wordmark.svg" alt="Rinkvia">
@@ -47,7 +47,9 @@
     en: { title: 'A friend invites you to Rinkvia', body: 'Open the invitation in the app: you become friends in one tap and see their stamps, badges and games.',
           open: 'Open in Rinkvia', get: 'I don’t have the app yet', later: 'After installing, come back to this link and tap “Open in Rinkvia”.' },
     de: { title: 'Ein Freund lädt dich zu Rinkvia ein', body: 'Öffne die Einladung in der App: ihr seid mit einem Tipp befreundet und du siehst seine Marken, Abzeichen und Spiele.',
-          open: 'In Rinkvia öffnen', get: 'Ich habe die App noch nicht', later: 'Komm nach der Installation auf diesen Link zurück und tippe auf „In Rinkvia öffnen“.' }
+          open: 'In Rinkvia öffnen', get: 'Ich habe die App noch nicht', later: 'Komm nach der Installation auf diesen Link zurück und tippe auf „In Rinkvia öffnen“.' },
+    it: { title: 'Un amico ti invita su Rinkvia', body: 'Apri l’invito nell’app: diventerete amici con un tocco e vedrai i suoi francobolli, i suoi badge e le sue partite.',
+          open: 'Apri in Rinkvia', get: 'Non ho ancora l’app', later: 'Dopo l’installazione, torna su questo link e tocca «Apri in Rinkvia».' }
   }[lang];
   if (T) { document.documentElement.lang = lang; document.querySelectorAll('[data-i18n]').forEach(function (e) { e.textContent = T[e.getAttribute('data-i18n')]; }); }
 })();
