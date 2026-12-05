@@ -19,7 +19,7 @@
 </header>
 <main class="legal"><h1>Informativa sulla privacy — Rinkvia</h1>
 <p><em>In caso di divergenza fa fede la versione francese.</em></p>
-<p>Ultimo aggiornamento: 3 dicembre 2026</p>
+<p>Ultimo aggiornamento: 5 dicembre 2026</p>
 <h2>1. Chi è responsabile dei tuoi dati?</h2>
 <p>Il titolare del trattamento è <strong>Ronisan Gnanendiran</strong>, Route de la Plaine 99, 1283 La Plaine (GE), Svizzera («Rinkvia», «noi»).
 Contatto per qualsiasi domanda sui tuoi dati: <strong>hello@rinkvia.com</strong>.</p>
@@ -66,9 +66,14 @@ Contatto per qualsiasi domanda sui tuoi dati: <strong>hello@rinkvia.com</strong>
 <td>Automatico</td>
 </tr>
 <tr>
-<td>Il tuo club del cuore (facoltativo), visibile ai tuoi amici; la tua posizione tra i tifosi di quel club su Rinkvia (visibile solo a te)</td>
+<td>Il tuo club del cuore (facoltativo), visibile ai tuoi amici; la tua posizione tra i tifosi di quel club su Rinkvia (visibile solo a te, senza i nomi degli altri tifosi); i tuoi amici accettati vedono il tuo numero di partite verificate del loro club nella loro classifica «Tra amici», come vedono già le tue partite</td>
 <td>Funzione «Il mio club del cuore»</td>
 <td>No (solo se scegli un club)</td>
+</tr>
+<tr>
+<td>Il giorno e il mese del tuo compleanno (facoltativo, mai l'anno), visibili solo a te</td>
+<td>Distintivo a sorpresa per una partita il giorno del tuo compleanno</td>
+<td>No (puoi rimuoverlo in qualsiasi momento nel tuo profilo)</td>
 </tr>
 <tr>
 <td>I tuoi amici: richieste inviate e ricevute, elenco degli amici, persone che hai bloccato</td>
@@ -100,9 +105,20 @@ Contatto per qualsiasi domanda sui tuoi dati: <strong>hello@rinkvia.com</strong>
 <td>Sapere se i tifosi ritornano, per migliorare l'app</td>
 <td>Automatico</td>
 </tr>
+<tr>
+<td>Le partite a cui pensi di andare (pista, giorno e ora, squadre se le indichi) e la tua scelta di mostrarle ai tuoi amici (dalla versione 1.0.4)</td>
+<td>Funzione «Le mie prossime partite»: i tuoi promemoria e «Ci vado anch’io» per i tuoi amici</td>
+<td>No (solo se la usi). Cancellate automaticamente 30 giorni dopo la partita</td>
+</tr>
+<tr>
+<td>L'indirizzo di notifica del tuo telefono (fornito da Apple o Google, tramite Expo), iPhone o Android, e la lingua dell'app (dalla versione 1.0.4)</td>
+<td>Avvisarti di una richiesta di amicizia, di una richiesta accettata o di un amico che va alla tua stessa partita</td>
+<td>No (solo se autorizzi le notifiche). Rimosso alla disconnessione e con il tuo account</td>
+</tr>
 </tbody>
 </table>
 <p><strong>La tua posizione (solo se la autorizzi):</strong> quando tocchi «Trova la mia pista» o fai un check-in per una partita del giorno, l'applicazione chiede <strong>una sola volta</strong> la posizione del tuo telefono. Serve unicamente a trovare la pista più vicina e a confermare che sei sul posto («verificato sul posto»): il server calcola la distanza dalla pista e poi <strong>dimentica immediatamente le coordinate</strong>. Con la tua partita viene registrato solo il risultato (verificato: sì o no). Nessun tracciamento, mai in background, nessuna posizione registrata. Se rifiuti, tutto funziona: la partita viene registrata come ricordo.</p>
+<p><strong>Notifiche e calendario (dalla versione 1.0.4, solo se le autorizzi):</strong> i promemoria delle tue partite (il giorno prima alle 18, 2 ore prima della partita, il giorno dopo se non hai fatto il check-in) sono programmati <strong>sul tuo telefono</strong>: per questo non viene inviato nulla. Le notifiche degli amici (richiesta ricevuta, richiesta accettata, un amico va alla stessa partita) sono inviate dal nostro server tramite il servizio di notifiche di Expo, poi da Apple o Google; contengono solo un nome utente e, per una partita, una pista e una data. I tuoi amici vedono una partita prevista solo se la lasci «Visibile ai miei amici» e se «Mostra la mia attività ai miei amici» è attivo. «Aggiungi al mio calendario» apre la finestra del tuo telefono, già compilata: <strong>Rinkvia non legge mai il tuo calendario</strong>. Puoi disattivare le notifiche in qualsiasi momento nelle impostazioni del telefono.</p>
 <p><strong>Non raccogliamo:</strong> posizioni registrate né cronologia dei tuoi spostamenti (il percorso «Andarci» è calcolato da Apple Mappe o Google Maps), i tuoi contatti, né dati di pagamento.</p>
 <p><strong>Le foto delle tue partite (solo se ne aggiungi):</strong> una foto per partita, scelta o scattata da te, ridotta e compressa sul tuo telefono, poi conservata in uno spazio di archiviazione privato (Supabase, Zurigo). Solo tu puoi vederla: i tuoi amici non vi hanno mai accesso. Puoi rimuoverla in qualsiasi momento; viene cancellata insieme al tuo account.</p>
 <p><strong>Nessuna pubblicità, nessun tracker pubblicitario, nessuna rivendita di dati.</strong> L'applicazione non utilizza <strong>alcuno strumento di analisi di terzi</strong> (niente Google Analytics, niente Facebook, nessun identificativo pubblicitario).</p>
@@ -116,19 +132,21 @@ Contatto per qualsiasi domanda sui tuoi dati: <strong>hello@rinkvia.com</strong>
 <li><strong>I nostri fornitori tecnici</strong> (responsabili del trattamento), solo per far funzionare il servizio:</li>
 <li><strong>Supabase Inc.</strong> — hosting del database e degli account. I dati sono ospitati <strong>in Svizzera (centro dati di Zurigo, regione eu-central-2)</strong>.</li>
 <li><strong>Apple Inc.</strong> — se scegli «Accedi con Apple».</li>
+<li><strong>Expo (650 Industries, Inc.)</strong>, <strong>Apple Inc.</strong> e <strong>Google LLC</strong> — consegna delle notifiche degli amici (indirizzo di notifica del telefono e testo del messaggio), solo se le autorizzi (dalla versione 1.0.4).</li>
 <li>Le e-mail di conferma dell'account e di reimpostazione della password sono inviate da Supabase e, prossimamente, dall'indirizzo noreply@rinkvia.com ospitato da <strong>Infomaniak Network SA</strong> (Svizzera).</li>
 <li>Non comunichiamo mai i tuoi dati a squadre, leghe, sponsor o inserzionisti.</li>
 </ul>
 <h2>4. Trasferimenti all'estero</h2>
-<p>I tuoi dati sono conservati in Svizzera (Zurigo). Alcuni fornitori sono società estere (per esempio Supabase Inc. e Apple Inc., negli Stati Uniti) che possono, per la manutenzione del loro servizio, accedere ai dati dall'estero. In questo caso ci basiamo su garanzie riconosciute (Paesi riconosciuti come in grado di offrire una protezione adeguata, oppure clausole contrattuali tipo).</p>
+<p>I tuoi dati sono conservati in Svizzera (Zurigo). Alcuni fornitori sono società estere (per esempio Supabase Inc., Apple Inc. ed Expo (650 Industries, Inc.), negli Stati Uniti) che possono, per la manutenzione del loro servizio, accedere ai dati dall'estero. In questo caso ci basiamo su garanzie riconosciute (Paesi riconosciuti come in grado di offrire una protezione adeguata, oppure clausole contrattuali tipo).</p>
 <h2>5. Per quanto tempo conserviamo i tuoi dati?</h2>
 <ul>
 <li>Finché il tuo account esiste.</li>
-<li><strong>Cancellazione dell'account:</strong> dall'applicazione (Profilo &gt; Il mio account &gt; Elimina il mio account). Il tuo account, il tuo profilo, le tue partite, i tuoi badge, i tuoi amici, il tuo codice di invito, le tue segnalazioni e i giorni di apertura dell'app vengono allora <strong>cancellati definitivamente e immediatamente</strong> dal database.</li>
+<li><strong>Cancellazione dell'account:</strong> dall'applicazione (Profilo &gt; Il mio account &gt; Elimina il mio account). Il tuo account, il tuo profilo, le tue partite, i tuoi badge, i tuoi amici, il tuo codice di invito, le tue partite previste, gli indirizzi di notifica dei tuoi telefoni, le tue segnalazioni e i giorni di apertura dell'app vengono allora <strong>cancellati definitivamente e immediatamente</strong> dal database.</li>
 <li>I backup tecnici del nostro fornitore di hosting possono conservarne una copia per un periodo limitato prima di essere sovrascritti.</li>
 </ul>
 <h2>6. Dati conservati sul tuo telefono</h2>
 <p>Per funzionare senza rete (piste con scarsa copertura), l'applicazione conserva sul tuo telefono una copia delle tue ultime schermate (passaporto, badge, piste) e la tua sessione di accesso. Questa copia viene <strong>cancellata quando esci dall'account</strong>. Se fai un check-in <strong>senza rete</strong>, la partita (e, per una partita del giorno, la posizione rilevata alla pista) viene conservata sul tuo telefono fino al suo invio automatico non appena la rete ritorna (al massimo 3 giorni); la posizione serve solo alla verifica «sul posto» e viene poi dimenticata come descritto sopra.</p>
+<p>I promemoria delle tue partite previste sono programmati sul tuo telefono e <strong>rimossi alla disconnessione</strong>, come l'indirizzo di notifica di questo telefono.</p>
 <h2>7. I tuoi diritti</h2>
 <p>Puoi in qualsiasi momento:
 - <strong>accedere ai tuoi dati e recuperarli</strong>: Profilo &gt; Il mio account &gt; Esporta i miei dati (file completo);

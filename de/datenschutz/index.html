@@ -19,7 +19,7 @@
 </header>
 <main class="legal"><h1>Datenschutzerklärung — Rinkvia</h1>
 <p><em>Bei Abweichungen ist die französische Fassung massgebend.</em></p>
-<p>Letzte Aktualisierung: 3. Dezember 2026</p>
+<p>Letzte Aktualisierung: 5. Dezember 2026</p>
 <h2>1. Wer ist für Ihre Daten verantwortlich?</h2>
 <p>Verantwortlicher für die Bearbeitung ist <strong>Ronisan Gnanendiran</strong>, Route de la Plaine 99, 1283 La Plaine (GE), Schweiz («Rinkvia», «wir»).
 Kontakt für alle Fragen zu Ihren Daten: <strong>hello@rinkvia.com</strong>.</p>
@@ -66,9 +66,14 @@ Kontakt für alle Fragen zu Ihren Daten: <strong>hello@rinkvia.com</strong>.</p>
 <td>Automatisch</td>
 </tr>
 <tr>
-<td>Ihr Lieblingsklub (freiwillig), für Ihre Freunde sichtbar; Ihr Rang unter den Fans dieses Klubs auf Rinkvia (nur für Sie sichtbar)</td>
+<td>Ihr Lieblingsklub (freiwillig), für Ihre Freunde sichtbar; Ihr Rang unter den Fans dieses Klubs auf Rinkvia (nur für Sie sichtbar, ohne Namen anderer Fans); Ihre bestätigten Freunde sehen Ihre Anzahl bestätigter Spiele ihres Klubs in ihrer Rangliste «Unter Freunden», so wie sie bereits Ihre Spiele sehen</td>
 <td>Funktion «Mein Herzensklub»</td>
 <td>Nein (nur wenn Sie einen Klub wählen)</td>
+</tr>
+<tr>
+<td>Tag und Monat Ihres Geburtstags (freiwillig, nie das Jahr), nur für Sie sichtbar</td>
+<td>Überraschungsabzeichen für ein Spiel an Ihrem Geburtstag</td>
+<td>Nein (jederzeit in Ihrem Profil entfernbar)</td>
 </tr>
 <tr>
 <td>Ihre Freunde: gesendete und erhaltene Anfragen, Freundesliste, von Ihnen blockierte Personen</td>
@@ -100,9 +105,20 @@ Kontakt für alle Fragen zu Ihren Daten: <strong>hello@rinkvia.com</strong>.</p>
 <td>Wissen, ob die Fans wiederkommen, um die App zu verbessern</td>
 <td>Automatisch</td>
 </tr>
+<tr>
+<td>Die Spiele, die Sie besuchen wollen (Stadion, Tag und Uhrzeit, Teams falls angegeben) und Ihre Wahl, sie Ihren Freunden zu zeigen (ab Version 1.0.4)</td>
+<td>Funktion «Meine nächsten Spiele»: Ihre Erinnerungen und «Ich komme auch» für Ihre Freunde</td>
+<td>Nein (nur wenn Sie sie nutzen). Automatisch 30 Tage nach dem Spiel gelöscht</td>
+</tr>
+<tr>
+<td>Die Mitteilungsadresse Ihres Telefons (von Apple oder Google, über Expo), iPhone oder Android, und die Sprache der App (ab Version 1.0.4)</td>
+<td>Sie über eine Freundschaftsanfrage, eine angenommene Anfrage oder einen Freund, der zum selben Spiel geht, informieren</td>
+<td>Nein (nur wenn Sie Mitteilungen erlauben). Beim Abmelden und mit Ihrem Konto entfernt</td>
+</tr>
 </tbody>
 </table>
 <p><strong>Ihr Standort (nur wenn Sie es erlauben):</strong> Wenn Sie auf «Mein Stadion finden» tippen oder für ein Spiel des Tages einchecken, fragt die Anwendung <strong>ein einziges Mal</strong> den Standort Ihres Telefons ab. Er dient ausschliesslich dazu, das nächstgelegene Stadion zu finden und zu bestätigen, dass Sie vor Ort sind («Vor Ort bestätigt»): Der Server berechnet die Entfernung zum Stadion und <strong>vergisst die Koordinaten sofort</strong>. Nur das Ergebnis (bestätigt: ja oder nein) wird mit Ihrem Spiel gespeichert. Keine Verfolgung, nie im Hintergrund, nie ein gespeicherter Standort. Wenn Sie ablehnen, funktioniert alles: Das Spiel wird als Erinnerung gespeichert.</p>
+<p><strong>Mitteilungen und Kalender (ab Version 1.0.4, nur wenn Sie sie erlauben):</strong> Die Erinnerungen an Ihre Spiele (am Vortag um 18 Uhr, 2 Stunden vor dem Spiel, am nächsten Tag, falls Sie nicht eingecheckt haben) werden <strong>auf Ihrem Telefon</strong> geplant: Dafür wird nichts gesendet. Mitteilungen über Freunde (Anfrage erhalten, Anfrage angenommen, ein Freund geht zum selben Spiel) sendet unser Server über den Mitteilungsdienst von Expo, danach Apple oder Google; sie enthalten nur einen Benutzernamen und, bei einem Spiel, ein Stadion und ein Datum. Ihre Freunde sehen ein geplantes Spiel nur, wenn es «Für meine Freunde sichtbar» bleibt und «Meine Aktivität meinen Freunden zeigen» eingeschaltet ist. «In meinen Kalender» öffnet das Fenster Ihres Telefons, bereits ausgefüllt: <strong>Rinkvia liest Ihren Kalender nie</strong>. Sie können Mitteilungen jederzeit in den Einstellungen des Telefons ausschalten.</p>
 <p><strong>Wir erheben nicht:</strong> gespeicherte Standorte oder einen Verlauf Ihrer Bewegungen (die Route «Hinfahren» wird von Apple Karten oder Google Maps berechnet), Ihre Kontakte oder Zahlungsdaten.</p>
 <p><strong>Ihre Spielfotos (nur wenn Sie welche hinzufügen):</strong> ein Foto pro Spiel, von Ihnen ausgewählt oder aufgenommen, auf Ihrem Telefon verkleinert und komprimiert und anschliessend in einem privaten Speicherbereich (Supabase, Zürich) aufbewahrt. Nur Sie können es sehen: Ihre Freunde haben nie Zugriff darauf. Sie können es jederzeit entfernen; es wird mit Ihrem Konto gelöscht.</p>
 <p><strong>Keine Werbung, keine Werbetracker, kein Weiterverkauf von Daten.</strong> Die Anwendung verwendet <strong>kein Analysetool eines Drittanbieters</strong> (kein Google Analytics, kein Facebook, keine Werbe-ID).</p>
@@ -116,19 +132,21 @@ Kontakt für alle Fragen zu Ihren Daten: <strong>hello@rinkvia.com</strong>.</p>
 <li><strong>Unsere technischen Dienstleister</strong> (Auftragsbearbeiter), ausschliesslich für den Betrieb des Dienstes:</li>
 <li><strong>Supabase Inc.</strong> — Hosting der Datenbank und der Konten. Die Daten werden <strong>in der Schweiz (Rechenzentrum Zürich, Region eu-central-2)</strong> gespeichert.</li>
 <li><strong>Apple Inc.</strong> — wenn Sie «Mit Apple anmelden» wählen.</li>
+<li><strong>Expo (650 Industries, Inc.)</strong>, <strong>Apple Inc.</strong> und <strong>Google LLC</strong> — Zustellung der Mitteilungen über Freunde (Mitteilungsadresse des Telefons und Text der Nachricht), nur wenn Sie sie erlauben (ab Version 1.0.4).</li>
 <li>Die E-Mails zur Kontobestätigung und zum Zurücksetzen des Passworts werden von Supabase und demnächst von der Adresse noreply@rinkvia.com versendet, die von <strong>Infomaniak Network SA</strong> (Schweiz) gehostet wird.</li>
 <li>Wir geben Ihre Daten niemals an Klubs, Ligen, Sponsoren oder Werbetreibende weiter.</li>
 </ul>
 <h2>4. Bekanntgabe ins Ausland</h2>
-<p>Ihre Daten werden in der Schweiz (Zürich) gespeichert. Einige Dienstleister sind ausländische Unternehmen (zum Beispiel Supabase Inc. und Apple Inc., in den Vereinigten Staaten), die für die Wartung ihres Dienstes aus dem Ausland auf Daten zugreifen können. In diesem Fall stützen wir uns auf anerkannte Garantien (Staaten mit anerkannt angemessenem Datenschutz oder Standardvertragsklauseln).</p>
+<p>Ihre Daten werden in der Schweiz (Zürich) gespeichert. Einige Dienstleister sind ausländische Unternehmen (zum Beispiel Supabase Inc., Apple Inc. und Expo (650 Industries, Inc.), in den Vereinigten Staaten), die für die Wartung ihres Dienstes aus dem Ausland auf Daten zugreifen können. In diesem Fall stützen wir uns auf anerkannte Garantien (Staaten mit anerkannt angemessenem Datenschutz oder Standardvertragsklauseln).</p>
 <h2>5. Wie lange bewahren wir Ihre Daten auf?</h2>
 <ul>
 <li>Solange Ihr Konto besteht.</li>
-<li><strong>Löschung des Kontos:</strong> in der Anwendung (Profil &gt; Mein Konto &gt; Konto löschen). Ihr Konto, Ihr Profil, Ihre Spiele, Ihre Abzeichen, Ihre Freunde, Ihr Einladungscode, Ihre Meldungen und die Tage, an denen Sie die App geöffnet haben, werden dann <strong>endgültig und sofort</strong> aus der Datenbank gelöscht.</li>
+<li><strong>Löschung des Kontos:</strong> in der Anwendung (Profil &gt; Mein Konto &gt; Konto löschen). Ihr Konto, Ihr Profil, Ihre Spiele, Ihre Abzeichen, Ihre Freunde, Ihr Einladungscode, Ihre geplanten Spiele, die Mitteilungsadressen Ihrer Telefone, Ihre Meldungen und die Tage, an denen Sie die App geöffnet haben, werden dann <strong>endgültig und sofort</strong> aus der Datenbank gelöscht.</li>
 <li>Die technischen Sicherungskopien unseres Hosting-Anbieters können während einer begrenzten Dauer eine Kopie enthalten, bevor sie überschrieben werden.</li>
 </ul>
 <h2>6. Auf Ihrem Telefon gespeicherte Daten</h2>
 <p>Damit die Anwendung ohne Netz funktioniert (Stadien mit schlechtem Empfang), speichert sie auf Ihrem Telefon eine Kopie Ihrer letzten Bildschirme (Pass, Abzeichen, Stadien) und Ihre Anmeldesitzung. Diese Kopie wird <strong>beim Abmelden gelöscht</strong>. Wenn Sie <strong>ohne Netz</strong> einchecken, wird das Spiel (und, bei einem Spiel des Tages, der im Stadion erfasste Standort) auf Ihrem Telefon aufbewahrt, bis es automatisch gesendet wird, sobald das Netz wieder verfügbar ist (höchstens 3 Tage); der Standort dient ausschliesslich der Bestätigung «vor Ort» und wird danach wie oben beschrieben vergessen.</p>
+<p>Die Erinnerungen an Ihre geplanten Spiele werden auf Ihrem Telefon geplant und <strong>beim Abmelden entfernt</strong>, wie die Mitteilungsadresse dieses Telefons.</p>
 <h2>7. Ihre Rechte</h2>
 <p>Sie können jederzeit:
 - <strong>auf Ihre Daten zugreifen und sie herunterladen</strong>: Profil &gt; Mein Konto &gt; Meine Daten exportieren (vollständige Datei);

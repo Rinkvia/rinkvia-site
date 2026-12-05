@@ -19,7 +19,7 @@
 </header>
 <main class="legal"><h1>Privacy policy — Rinkvia</h1>
 <p><em>In case of discrepancy, the French version prevails.</em></p>
-<p>Last updated: 3 December 2026</p>
+<p>Last updated: 5 December 2026</p>
 <h2>1. Who is responsible for your data?</h2>
 <p>The controller is <strong>Ronisan Gnanendiran</strong>, Route de la Plaine 99, 1283 La Plaine (GE), Switzerland ("Rinkvia", "we").
 Contact for any question about your data: <strong>hello@rinkvia.com</strong>.</p>
@@ -66,9 +66,14 @@ Contact for any question about your data: <strong>hello@rinkvia.com</strong>.</p
 <td>Automatic</td>
 </tr>
 <tr>
-<td>Your favourite club (optional), visible to your friends; your rank among that club's fans on Rinkvia (visible to you only)</td>
+<td>Your favourite club (optional), visible to your friends; your rank among that club's fans on Rinkvia (visible to you only, without other fans' names); your accepted friends see your number of verified games of their club in their "Among friends" ranking, as they already see your games</td>
 <td>"My club" feature</td>
 <td>No (only if you choose a club)</td>
+</tr>
+<tr>
+<td>The day and month of your birthday (optional, never the year), visible to you only</td>
+<td>Surprise badge for a game on your birthday</td>
+<td>No (you can remove it at any time in your profile)</td>
 </tr>
 <tr>
 <td>Your friends: requests sent and received, friends list, people you have blocked</td>
@@ -100,9 +105,20 @@ Contact for any question about your data: <strong>hello@rinkvia.com</strong>.</p
 <td>Know whether fans come back, to improve the app</td>
 <td>Automatic</td>
 </tr>
+<tr>
+<td>The games you plan to attend (rink, day and time, teams if you add them) and your choice to show them to your friends (from version 1.0.4)</td>
+<td>"My next games": your reminders, and "I'm going too" for your friends</td>
+<td>No (only if you use it). Deleted automatically 30 days after the game</td>
+</tr>
+<tr>
+<td>Your phone's notification address (provided by Apple or Google, via Expo), iPhone or Android, and the app language (from version 1.0.4)</td>
+<td>Telling you about a friend request, an accepted request or a friend going to the same game as you</td>
+<td>No (only if you allow notifications). Removed when you sign out and with your account</td>
+</tr>
 </tbody>
 </table>
 <p><strong>Your location (only if you allow it):</strong> when you tap "Find my rink" or check in for a game taking place that day, the application asks <strong>once</strong> for your phone's location. It is used only to find the nearest rink and to confirm that you are there ("Verified on site"): the server calculates the distance to the rink and then <strong>immediately forgets the coordinates</strong>. Only the result (verified: yes or no) is stored with your game. No tracking, never in the background, no location ever stored. If you refuse, everything still works: the game is recorded as a memory.</p>
+<p><strong>Notifications and calendar (from version 1.0.4, only if you allow them):</strong> the reminders of your games (the day before at 6 pm, 2 hours before the game, the next day if you did not check in) are scheduled <strong>on your phone</strong>: nothing is sent for them. Friend notifications (request received, request accepted, a friend going to the same game) are sent by our server through Expo's notification service, then by Apple or Google; they only contain a username and, for a game, a rink and a date. Your friends only see a planned game if you leave it "Visible to my friends" and "Show my activity to my friends" is on. "Add to my calendar" opens your phone's own window, already filled in: <strong>Rinkvia never reads your calendar</strong>. You can turn notifications off at any time in your phone's settings.</p>
 <p><strong>We do not collect:</strong> any stored location or history of your movements (the "Get there" route is calculated by Apple Maps or Google Maps), your contacts, or payment data.</p>
 <p><strong>Your game photos (only if you add any):</strong> one photo per game, chosen or taken by you, resized and compressed on your phone, then kept in a private storage space (Supabase, Zurich). Only you can see it: your friends never have access to it. You can remove it at any time; it is deleted together with your account.</p>
 <p><strong>No advertising, no advertising trackers, no resale of data.</strong> The application uses <strong>no third-party analytics tool</strong> (no Google Analytics, no Facebook, no advertising identifier).</p>
@@ -116,19 +132,21 @@ Contact for any question about your data: <strong>hello@rinkvia.com</strong>.</p
 <li><strong>Our technical service providers</strong> (processors), only to run the service:</li>
 <li><strong>Supabase Inc.</strong> — hosting of the database and accounts. The data is hosted <strong>in Switzerland (Zurich data centre, region eu-central-2)</strong>.</li>
 <li><strong>Apple Inc.</strong> — if you choose "Sign in with Apple".</li>
+<li><strong>Expo (650 Industries, Inc.)</strong>, <strong>Apple Inc.</strong> and <strong>Google LLC</strong> — delivery of friend notifications (the phone's notification address and the message text), only if you allow them (from version 1.0.4).</li>
 <li>Account confirmation and password reset e-mails are sent by Supabase and, soon, from the address noreply@rinkvia.com hosted by <strong>Infomaniak Network SA</strong> (Switzerland).</li>
 <li>We never disclose your data to clubs, leagues, sponsors or advertisers.</li>
 </ul>
 <h2>4. Transfers abroad</h2>
-<p>Your data is stored in Switzerland (Zurich). Some service providers are foreign companies (for example Supabase Inc. and Apple Inc., in the United States) which may, for the maintenance of their service, access data from abroad. In that case, we rely on recognised safeguards (countries recognised as providing adequate protection, or standard contractual clauses).</p>
+<p>Your data is stored in Switzerland (Zurich). Some service providers are foreign companies (for example Supabase Inc., Apple Inc. and Expo (650 Industries, Inc.), in the United States) which may, for the maintenance of their service, access data from abroad. In that case, we rely on recognised safeguards (countries recognised as providing adequate protection, or standard contractual clauses).</p>
 <h2>5. How long do we keep your data?</h2>
 <ul>
 <li>As long as your account exists.</li>
-<li><strong>Account deletion:</strong> from the application (Profile &gt; My account &gt; Delete my account). Your account, your profile, your games, your badges, your friends, your invitation code, your reports and the days on which you opened the app are then <strong>permanently and immediately erased</strong> from the database.</li>
+<li><strong>Account deletion:</strong> from the application (Profile &gt; My account &gt; Delete my account). Your account, your profile, your games, your badges, your friends, your invitation code, your planned games, your phones' notification addresses, your reports and the days on which you opened the app are then <strong>permanently and immediately erased</strong> from the database.</li>
 <li>Our hosting provider's technical backups may keep a copy for a limited period before being overwritten.</li>
 </ul>
 <h2>6. Data kept on your phone</h2>
 <p>To work without a network (rinks with poor coverage), the application keeps on your phone a copy of your latest screens (passport, badges, rinks) and your sign-in session. This copy is <strong>erased when you sign out</strong>. If you check in <strong>without a network</strong>, the game (and, for a game taking place that day, the location taken at the rink) is kept on your phone until it is sent automatically as soon as the network returns (at most 3 days); the location is used only for the "on site" verification and is then forgotten as described above.</p>
+<p>The reminders of your planned games are scheduled on your phone and <strong>removed when you sign out</strong>, like this phone's notification address.</p>
 <h2>7. Your rights</h2>
 <p>At any time, you can:
 - <strong>access your data and retrieve it</strong>: Profile &gt; My account &gt; Export my data (complete file);
