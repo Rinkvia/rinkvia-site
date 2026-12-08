@@ -30,7 +30,7 @@
   <a class="btn quiet" id="store" href="/" data-i18n="get">Je n’ai pas encore l’app</a>
   <p class="muted" style="font-size:14px" data-i18n="later">Après l’installation, reviens sur ce lien et touche « Ouvrir dans Rinkvia ».</p>
 </section></main>
-<footer><div class="in"><span>© Rinkvia · Explore. Collect. Remember.</span><span><a href="/confidentialite/">Politique de confidentialité</a> · <a href="/conditions/">Conditions d’utilisation</a> · <a href="mailto:hello@rinkvia.com">hello@rinkvia.com</a></span><span>Patinoires : © les contributeurs d’OpenStreetMap</span></div></footer>
+<footer><div class="in"><span>© Rinkvia · Explore. Collect. Remember.</span><span><a href="/confidentialite/">Politique de confidentialité</a> · <a href="/conditions/">Conditions d’utilisation</a> · <a href="/suppression-compte/">Supprimer mon compte</a> · <a href="mailto:hello@rinkvia.com">hello@rinkvia.com</a></span><span>Patinoires : © les contributeurs d’OpenStreetMap</span></div></footer>
 <script>
 (function () {
   var c = (new URLSearchParams(location.search).get('c') || '').toLowerCase();
@@ -53,6 +53,8 @@
           open: 'Apri in Rinkvia', get: 'Non ho ancora l’app', later: 'Dopo l’installazione, torna su questo link e tocca «Apri in Rinkvia».' }
   }[lang];
   if (T) { document.documentElement.lang = lang; document.querySelectorAll('[data-i18n]').forEach(function (e) { e.textContent = T[e.getAttribute('data-i18n')]; }); }
+  // no store for this phone yet (Android until January 2027): the home page in the visitor's language
+  if (T && store.getAttribute('href') === '/') store.href = '/' + lang + '/';
 })();
 </script>
 </body>

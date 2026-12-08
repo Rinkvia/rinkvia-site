@@ -9,58 +9,191 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/style.css">
 <title>Rinkvia — Le passeport numérique des fans de hockey</title>
-<meta name="description" content="Rinkvia : un timbre pour chaque patinoire visitée, des badges à débloquer et la carte de tes cantons qui se colorie au fil de tes matchs.">
-<meta property="og:title" content="Rinkvia — Explore. Collect. Remember.">
-<meta property="og:description" content="Le passeport numérique des fans de hockey sur glace.">
+<meta name="description" content="Fais ton check-in à la patinoire et reçois son timbre illustré, daté du match. Badges, amis, infos pratiques. Gratuit sur iPhone, Android en janvier 2027.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rinkvia.com/">
+<meta property="og:title" content="Rinkvia — Your digital hockey passport">
+<meta property="og:description" content="Chaque patinoire a son timbre. Gratuit sur iPhone, Android en janvier 2027.">
+<meta property="og:image" content="https://rinkvia.com/assets/og-image-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://rinkvia.com/">
+<link rel="preload" href="/assets/fonts/manrope-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="alternate" hreflang="fr" href="https://rinkvia.com/">
 <link rel="alternate" hreflang="en" href="https://rinkvia.com/en/">
 <link rel="alternate" hreflang="de" href="https://rinkvia.com/de/">
 <link rel="alternate" hreflang="it" href="https://rinkvia.com/it/">
 <link rel="alternate" hreflang="x-default" href="https://rinkvia.com/">
-<meta property="og:image" content="https://rinkvia.com/assets/og-image-1200x630.png">
 </head>
-<body class="home">
+<body class="landing">
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false"><defs>
+  <g id="pm" fill="none"><circle cx="50" cy="50" r="40"/><path d="M92 38q9-7 18 0t18 0M92 50q9-7 18 0t18 0M92 62q9-7 18 0t18 0"/></g>
+  <path id="ok" d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</defs></svg>
 <div class="top"></div>
 <header class="bar">
   <a class="logo" href="/" aria-label="Rinkvia"><img src="/assets/rinkvia-wordmark.svg" alt="Rinkvia"></a>
   <div class="links"><nav><a href="/confidentialite/">Confidentialité</a><a href="/conditions/">Conditions</a><a href="mailto:hello@rinkvia.com">Contact</a></nav><div class="langs" role="navigation" aria-label="Langue"><span lang="fr" aria-current="page">FR</span><a href="/en/" lang="en" hreflang="en">EN</a><a href="/de/" lang="de" hreflang="de">DE</a><a href="/it/" lang="it" hreflang="it">IT</a></div></div>
 </header>
-<main>
-  <section class="hero">
-    <img class="wordmark" src="/assets/rinkvia-wordmark.svg" alt="Rinkvia">
-    <p class="kicker">Explore. Collect. Remember.</p>
-    <h1>Le passeport numérique<br>des fans de hockey sur glace.</h1>
-    <p class="muted">Un timbre pour chaque patinoire visitée, des badges à débloquer, la carte de tes cantons qui se colorie au fil de tes matchs, et tes amis dans les tribunes.</p>
-    <div class="store"><a class="btn store-btn" href="https://apps.apple.com/app/rinkvia-passeport-hockey/id6841175644">Télécharger sur l’App Store</a>
-    <p class="muted store-note">Android : bientôt</p></div>
+<main class="lp">
+
+  <section class="lp-hero">
+    <div class="lp-hero-text">
+      <p class="eyebrow">Your digital hockey passport</p>
+      <h1>Chaque patinoire a son timbre.</h1>
+      <p class="lead">Fais ton check-in au match : le timbre illustré de la patinoire se pose dans ton passeport, avec la date. Tes matchs deviennent une collection.</p>
+      <div class="cta">
+        <a class="btn-store" href="https://apps.apple.com/app/rinkvia-passeport-hockey/id6841175644"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>Télécharger sur l’App Store</a>
+        <p class="cta-note">Gratuit · Sans publicité · Android en janvier 2027</p>
+      </div>
+      <a class="founder-chip" href="#founders"><img src="/assets/img/badge-founder.webp" alt="" width="28" height="28">1000 places de membre fondateur<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+    </div>
+
+    <div class="lp-hero-art">
+      <div class="phone" role="img" aria-label="Écran de l’app Rinkvia : la page Suisse du passeport, avec quatre timbres illustrés datés.">
+        <div class="screen">
+          <p class="ph-title">Mon passeport</p>
+          <div class="page">
+            <div class="page-head">
+              <svg class="flag" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="4" fill="#E62D3D"/><path d="M13 6h6v7h7v6h-7v7h-6v-7H6v-6h7z" fill="#fff"/></svg>
+              <div><p class="ph-visa">Page 1 · Visa</p><p class="ph-country">Suisse</p></div>
+            </div>
+            <div class="ph-bar"><span></span></div>
+            <p class="ph-count">4 patinoires sur 149</p>
+            <div class="ph-stamps">
+              <div class="stp"><div class="art"><img src="/assets/img/stamp-geneve.webp" alt="" width="288" height="288"><span class="pl">GE</span><span class="nm">Genève<b>2026</b></span></div><svg class="pm" viewBox="0 0 145 100" aria-hidden="true"><use href="#pm" class="h"/><use href="#pm" class="i"/><text x="50" y="52">05.12</text><text class="y" x="50" y="70">2026</text></svg></div>
+              <div class="stp"><div class="art"><img src="/assets/img/stamp-luzern.webp" alt="" width="288" height="288"><span class="pl">LU</span><span class="nm">Luzern<b>2026</b></span></div><svg class="pm" viewBox="0 0 145 100" aria-hidden="true"><use href="#pm" class="h"/><use href="#pm" class="i"/><text x="50" y="52">28.11</text><text class="y" x="50" y="70">2026</text></svg></div>
+              <div class="stp"><div class="art"><img src="/assets/img/stamp-bern.webp" alt="" width="288" height="288"><span class="pl">BE</span><span class="nm">Bern<b>2026</b></span></div><svg class="pm" viewBox="0 0 145 100" aria-hidden="true"><use href="#pm" class="h"/><use href="#pm" class="i"/><text x="50" y="52">14.11</text><text class="y" x="50" y="70">2026</text></svg></div>
+              <div class="stp"><div class="art"><img src="/assets/img/stamp-ascona.webp" alt="" width="288" height="288"><span class="pl">TI</span><span class="nm">Ascona<b>2026</b></span></div><svg class="pm" viewBox="0 0 145 100" aria-hidden="true"><use href="#pm" class="h"/><use href="#pm" class="i"/><text x="50" y="52">17.10</text><text class="y" x="50" y="70">2026</text></svg></div>
+            </div>
+          </div>
+          <div class="ph-tabs" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6h-6v6H4z"/></svg>
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>
+            <span class="puck"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="10" rx="7" ry="3" fill="#fff" stroke="none"/><path d="M5 10v3.5c0 1.7 3.1 3 7 3s7-1.3 7-3V10" fill="#FBD5D9" stroke="none"/></svg></span>
+            <svg viewBox="0 0 24 24" class="on"><rect x="5" y="3.5" width="14" height="17" rx="2"/><circle cx="12" cy="11" r="3"/><path d="M9 16.5h6"/></svg>
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20c.8-3.8 3.8-5.7 7.5-5.7s6.7 1.9 7.5 5.7"/></svg>
+          </div>
+        </div>
+      </div>
+      <img class="float f-a" src="/assets/img/badge-founder.webp" alt="" width="192" height="192">
+      <img class="float f-b" src="/assets/img/badge-advent-2026.webp" alt="" width="192" height="192">
+    </div>
   </section>
-  <section class="grid" aria-label="Ce que fait Rinkvia">
-    <div class="card featured">
-      <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#DCEFFC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><circle cx="12" cy="12" r="4"/><path d="M4 8h-1M4 12h-1M4 16h-1M20 8h1M20 12h1M20 16h1"/></svg></div>
-      <h3>Un timbre par patinoire</h3>
-      <p>Fais ton check-in au match, vérifié sur place, et ton passeport se remplit, patinoire après patinoire.</p>
-    </div>
-    <div class="card">
-      <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg></div>
-      <h3>Des badges à débloquer</h3>
-      <p>Prolongations, voyages en transports publics, patinoires historiques : chaque match peut en débloquer un.</p>
-    </div>
-    <div class="card">
-      <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#DCEFFC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg></div>
-      <h3>Ta carte de la Suisse</h3>
-      <p>Toutes les patinoires du pays sur une carte, et tes cantons qui se colorient au fil de la saison.</p>
-    </div>
-    <div class="card">
-      <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#DCEFFC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.3"/><path d="M3 19.5c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c2.8.2 5 2 5 5.3"/></svg></div>
-      <h3>Tes amis dans les tribunes</h3>
-      <p>Vois les patinoires de tes amis, et retrouve les soirées passées à la même patinoire.</p>
+
+  <section class="lp-sec lp-stamps" id="stamps">
+    <p class="eyebrow">Le passeport</p>
+    <h2>149 patinoires suisses, 149 timbres illustrés.</h2>
+    <p class="sec-lead">En Suisse, chaque patinoire a son propre timbre illustré, de Genève à Ambrì. Rinkvia couvre 14 pays : ailleurs, les timbres illustrés arrivent pays par pays.</p>
+    <div class="stamp-row" role="img" aria-label="Six timbres illustrés de patinoires suisses">
+      <div class="stp"><div class="art"><img src="/assets/img/stamp-lausanne.webp" alt="" width="288" height="288" loading="lazy"><span class="pl">VD</span><span class="nm">Lausanne</span></div></div>
+      <div class="stp"><div class="art"><img src="/assets/img/stamp-engelberg.webp" alt="" width="288" height="288" loading="lazy"><span class="pl">OW</span><span class="nm">Engelberg</span></div><svg class="pm" viewBox="0 0 145 100" aria-hidden="true"><use href="#pm" class="h"/><use href="#pm" class="i"/><text x="50" y="52">21.11</text><text class="y" x="50" y="70">2026</text></svg></div>
+      <div class="stp"><div class="art"><img src="/assets/img/stamp-ambri.webp" alt="" width="288" height="288" loading="lazy"><span class="pl">TI</span><span class="nm">Ambrì</span></div></div>
+      <div class="stp"><div class="art"><img src="/assets/img/stamp-champery.webp" alt="" width="288" height="288" loading="lazy"><span class="pl">VS</span><span class="nm">Champéry</span></div></div>
+      <div class="stp"><div class="art"><img src="/assets/img/stamp-lachen.webp" alt="" width="288" height="288" loading="lazy"><span class="pl">SZ</span><span class="nm">Lachen</span></div><svg class="pm" viewBox="0 0 145 100" aria-hidden="true"><use href="#pm" class="h"/><use href="#pm" class="i"/><text x="50" y="52">03.10</text><text class="y" x="50" y="70">2026</text></svg></div>
+      <div class="stp"><div class="art"><img src="/assets/img/stamp-gstaad.webp" alt="" width="288" height="288" loading="lazy"><span class="pl">BE</span><span class="nm">Gstaad</span></div></div>
     </div>
   </section>
-  <section class="hero" style="padding-top:36px">
-    <p class="muted">Gratuit · Données hébergées en Europe · Aucune publicité</p>
-    <p>Contact : <a href="mailto:hello@rinkvia.com">hello@rinkvia.com</a></p>
+
+  <section class="lp-sec feat">
+    <div class="feat-text">
+      <p class="eyebrow">Badges et événements</p>
+      <h2>Des badges à débloquer, même des secrets.</h2>
+      <p>Prolongation, voyage en transports publics, glace naturelle : chaque match peut en débloquer un. Et des événements de saison, comme le calendrier de l’Avent du hockey, jusqu’au 24 décembre.</p>
+    </div>
+    <div class="feat-art">
+      <div class="badges" role="img" aria-label="Six badges Rinkvia">
+        <img src="/assets/img/badge-first-game.webp" alt="" width="192" height="192" loading="lazy">
+        <img src="/assets/img/badge-overtime-1.webp" alt="" width="192" height="192" loading="lazy">
+        <img src="/assets/img/badge-train-1-public-transport.webp" alt="" width="192" height="192" loading="lazy">
+        <img src="/assets/img/badge-natural-ice.webp" alt="" width="192" height="192" loading="lazy">
+        <img src="/assets/img/badge-friends-1.webp" alt="" width="192" height="192" loading="lazy">
+        <img src="/assets/img/badge-secret-seal.webp" alt="" width="192" height="192" loading="lazy">
+      </div>
+      <div class="event">
+        <div class="stp mini"><div class="art"><img src="/assets/img/stamp-avent.webp" alt="" width="288" height="288" loading="lazy"></div></div>
+        <div><p class="ev-kicker">Événement de Noël</p><p class="ev-title">Le calendrier de l’Avent du hockey</p><p class="ev-body">Un match vérifié sur place entre le 1er et le 24 décembre = le badge.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="lp-sec feat rev">
+    <div class="feat-text">
+      <p class="eyebrow">Entre amis</p>
+      <h2>Tes amis dans les tribunes.</h2>
+      <p>Le fil « Dans les tribunes » montre les check-ins de tes amis. Avec « J’y vais », vous prévoyez le prochain match ensemble.</p>
+    </div>
+    <div class="feat-art ui" aria-hidden="true">
+      <p class="ui-kicker">Dans les tribunes</p>
+      <div class="ui-row">
+        <span class="avatar a1">PT</span>
+        <div class="ui-main"><p class="ui-strong">@puck_traveller a tamponné Luzern</p><p class="ui-ok"><svg viewBox="0 0 24 24" width="16" height="16"><use href="#ok" stroke="currentColor"/></svg>Vérifié sur place</p></div>
+        <div class="stp tiny"><div class="art"><img src="/assets/img/stamp-luzern.webp" alt="" width="288" height="288" loading="lazy"></div></div>
+      </div>
+      <p class="ui-kicker">Tes amis y vont</p>
+      <div class="ui-row plan">
+        <span class="date"><b>12</b>DÉC</span>
+        <div class="ui-main"><p class="ui-strong">Bern</p><p class="ui-sub">samedi · 19:45</p><p class="ui-who">@puck_rookie y va</p></div>
+        <span class="ui-btn">J’y vais aussi</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="lp-sec feat">
+    <div class="feat-text">
+      <p class="eyebrow">Infos pratiques</p>
+      <h2>Tout pour y aller.</h2>
+      <p>Pour chaque patinoire : l’adresse, l’arrêt et la gare les plus proches, et l’itinéraire dans ton app de cartes.</p>
+    </div>
+    <div class="feat-art ui" aria-hidden="true">
+      <div class="ui-row"><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg></span><p class="ui-strong">Adresse</p></div>
+      <div class="ui-row"><span class="ico"><svg viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="14" rx="3"/><path d="M5 11h14M8.5 20.5l1-3M15.5 20.5l-1-3"/><circle cx="9" cy="14.3" r=".6"/><circle cx="15" cy="14.3" r=".6"/></svg></span><p class="ui-strong">Arrêt le plus proche</p></div>
+      <div class="ui-row"><span class="ico"><svg viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="14" rx="3"/><path d="M6 10h12M9 21l1.5-4M15 21l-1.5-4"/><circle cx="9.5" cy="13.5" r=".6"/><circle cx="14.5" cy="13.5" r=".6"/></svg></span><p class="ui-strong">Gare la plus proche</p></div>
+      <span class="ui-btn wide"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-8-8 18-2-8z"/></svg>Itinéraire</span>
+    </div>
+  </section>
+
+  <section class="founders" id="founders">
+    <img class="fd-badge" src="/assets/img/badge-founder.webp" alt="Le badge mythique Membre fondateur" width="192" height="192" loading="lazy">
+    <div class="fd-text">
+      <p class="eyebrow">Membres fondateurs</p>
+      <h2>1000 places de membre fondateur.</h2>
+      <p>Les places sont attribuées dans l’ordre des inscriptions, avant le 1er février 2027. Chaque membre fondateur reçoit :</p>
+      <ul class="perks">
+        <li><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><use href="#ok" stroke="currentColor"/></svg>un numéro de membre fondateur à vie</li>
+        <li><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><use href="#ok" stroke="currentColor"/></svg>le badge mythique</li>
+        <li><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><use href="#ok" stroke="currentColor"/></svg>1 an de Rinkvia Plus offert</li>
+      </ul>
+      <a class="btn-store" href="https://apps.apple.com/app/rinkvia-passeport-hockey/id6841175644"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>Télécharger sur l’App Store</a>
+    </div>
+  </section>
+
+  <section class="plus" id="plus">
+    <div class="plus-art"><div class="stp gold" role="img" aria-label="Un timbre illustré en édition or"><div class="art"><img src="/assets/img/stamp-gstaad.webp" alt="" width="288" height="288" loading="lazy"></div></div></div>
+    <div class="plus-text">
+      <p class="eyebrow">Rinkvia Plus</p>
+      <h2>Rinkvia Plus arrive fin février – début mars 2027.</h2>
+      <p class="plus-tagline">Gratuit, tu vis ta passion. Avec Rinkvia Plus, tu l’immortalises.</p>
+      <ul class="plus-list">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="6.5" width="17" height="13" rx="3"/><circle cx="12" cy="13" r="3.6"/><path d="M9 6.5l1.2-2h3.6l1.2 2"/></svg>3 photos par match au lieu d’une</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v3a2 2 0 0 0 0 4v3H4v-3a2 2 0 0 0 0-4z"/><path d="M14 7v10" stroke-dasharray="2 2"/></svg>Des billets collector</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V11M10 20V5M15 20v-7M20 20V9"/></svg>Tes statistiques de collectionneur</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2"/></svg>Le son du match</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M4 11l8 5 8-5M8 8V5h8v3"/></svg>La capsule</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg>L’édition or de tes timbres</li>
+      </ul>
+      <p class="plus-free">Tes timbres, tes badges, ton passeport et tes amis restent gratuits. Aucun badge ne s’achète.</p>
+    </div>
+  </section>
+
+  <section class="lp-end">
+    <p class="signature">Explore. Collect. Remember.</p>
+    <h2>Ton prochain match mérite un timbre.</h2>
+    <a class="btn-store" href="https://apps.apple.com/app/rinkvia-passeport-hockey/id6841175644"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>Télécharger sur l’App Store</a>
+    <p class="cta-note">iPhone : disponible maintenant · Android : en janvier 2027</p>
+    <p class="cta-note">Tes données sont hébergées en Suisse (Zurich).</p>
+    <p class="cta-note">Contact : <a href="mailto:hello@rinkvia.com">hello@rinkvia.com</a></p>
   </section>
 </main>
-<footer><div class="in"><span>© Rinkvia · Explore. Collect. Remember.</span><span><a href="/confidentialite/">Politique de confidentialité</a> · <a href="/conditions/">Conditions d’utilisation</a> · <a href="mailto:hello@rinkvia.com">hello@rinkvia.com</a></span><span>Patinoires : © les contributeurs d’OpenStreetMap</span></div></footer>
+<footer><div class="in"><span>© Rinkvia · Explore. Collect. Remember.</span><span><a href="/confidentialite/">Politique de confidentialité</a> · <a href="/conditions/">Conditions d’utilisation</a> · <a href="/suppression-compte/">Supprimer mon compte</a> · <a href="mailto:hello@rinkvia.com">hello@rinkvia.com</a></span><span>Patinoires : © les contributeurs d’OpenStreetMap</span></div></footer>
 </body>
 </html>
