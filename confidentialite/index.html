@@ -18,7 +18,7 @@
   <div class="links"><nav><a href="/confidentialite/">Confidentialité</a><a href="/conditions/">Conditions</a><a href="mailto:hello@rinkvia.com">Contact</a></nav><div class="langs" role="navigation" aria-label="Langue"><span lang="fr" aria-current="page">FR</span><a href="/en/privacy/" lang="en" hreflang="en">EN</a><a href="/de/datenschutz/" lang="de" hreflang="de">DE</a><a href="/it/privacy/" lang="it" hreflang="it">IT</a></div></div>
 </header>
 <main class="legal"><h1>Politique de confidentialité — Rinkvia</h1>
-<p>Dernière mise à jour : 6 décembre 2026</p>
+<p>Dernière mise à jour : 17 décembre 2026</p>
 <h2>1. Qui est responsable de vos données ?</h2>
 <p>Le responsable du traitement est <strong>Ronisan Gnanendiran</strong>, Route de la Plaine 99, 1283 La Plaine (GE), Suisse (« Rinkvia », « nous »).
 Contact pour toute question sur vos données : <strong>hello@rinkvia.com</strong>.</p>
@@ -45,14 +45,14 @@ Contact pour toute question sur vos données : <strong>hello@rinkvia.com</strong
 <td>Oui, si connexion par e-mail</td>
 </tr>
 <tr>
-<td>Pseudo et nom affiché</td>
+<td>Pseudo (vos amis voient seulement votre @pseudo, jamais votre nom)</td>
 <td>Personnaliser votre passeport</td>
 <td>Non</td>
 </tr>
 <tr>
 <td>Langue de l'application</td>
 <td>Afficher l'app dans votre langue</td>
-<td>Automatique</td>
+<td>Automatique (celle du téléphone), ou choisie dans Compte et réglages &gt; Langue ; ce choix reste sur votre téléphone</td>
 </tr>
 <tr>
 <td>Vos matchs enregistrés : patinoire, date, équipes, score, prolongation / tirs au but, moyen de transport, note personnelle</td>
@@ -116,13 +116,14 @@ Contact pour toute question sur vos données : <strong>hello@rinkvia.com</strong
 </tr>
 <tr>
 <td>L'adresse de notification de votre téléphone (fournie par Apple ou Google, via Expo), iPhone ou Android, et la langue de l'app (à partir de la version 1.0.4)</td>
-<td>Vous prévenir d'une demande d'ami, d'une demande acceptée ou d'un ami qui va au même match que vous</td>
+<td>Vous prévenir d'une demande d'ami, d'une demande acceptée, d'un ami qui va au même match que vous ou d'un ami vérifié sur place à une patinoire</td>
 <td>Non (seulement si vous autorisez les notifications). Retirée à la déconnexion et avec votre compte</td>
 </tr>
 </tbody>
 </table>
 <p><strong>Votre position (seulement si vous l'autorisez) :</strong> lorsque vous appuyez sur « Trouver ma patinoire » ou que vous faites un check-in pour un match du jour, l'application demande <strong>une seule fois</strong> la position de votre téléphone. Elle sert uniquement à trouver la patinoire la plus proche et à confirmer que vous êtes sur place (« vérifié sur place ») : le serveur calcule la distance avec la patinoire puis <strong>oublie immédiatement les coordonnées</strong>. Seul le résultat (vérifié : oui ou non) est enregistré avec votre match. Aucun suivi, jamais en arrière-plan, jamais de position enregistrée. Si vous refusez, tout fonctionne : le match est enregistré comme souvenir.</p>
 <p><strong>Notifications et calendrier (à partir de la version 1.0.4, seulement si vous les autorisez) :</strong> les rappels de vos matchs (la veille à 18 h, 2 h avant le match, le lendemain si vous n'avez pas fait de check-in) sont programmés <strong>sur votre téléphone</strong> : rien n'est envoyé pour cela. Les notifications d'amis (demande reçue, demande acceptée, un ami va au même match) sont envoyées par notre serveur via le service de notifications d'Expo, puis par Apple ou Google ; elles contiennent uniquement un pseudo, et pour un match une patinoire et une date. Vos amis ne voient un match prévu que si vous le laissez « Visible par mes amis » et que « Montrer mon activité à mes amis » est activé. « Ajouter à mon calendrier » ouvre la fenêtre de votre téléphone, déjà remplie : <strong>Rinkvia ne lit jamais votre calendrier</strong>. Vous pouvez couper les notifications à tout moment dans les réglages du téléphone.</p>
+<p><strong>Quand un ami tamponne une patinoire :</strong> quand le check-in d'un de vos amis est vérifié sur place, notre serveur vous envoie une notification qui contient uniquement son pseudo et le nom de la patinoire, seulement si cet ami montre son activité à ses amis, jamais entre 23 h et 8 h et au plus 5 par jour. Vos amis reçoivent la même notification pour vos check-ins vérifiés sur place, sauf si vous désactivez « Montrer mon activité à mes amis ». Vous pouvez couper ces notifications dans Compte et réglages &gt; Notifications. Pour n'envoyer qu'une notification par ami et par jour, le serveur garde au plus 2 jours la trace de l'envoi (qui, à qui, quel jour), puis l'efface.</p>
 <p><strong>Nous ne collectons pas :</strong> de position enregistrée ni d'historique de vos déplacements (l'itinéraire « Y aller » est calculé par Apple Plans ou Google Maps), vos contacts, ni de données de paiement.</p>
 <p><strong>Vos photos de match (seulement si vous en ajoutez) :</strong> une photo par match, choisie ou prise par vous, réduite et compressée sur votre téléphone, puis conservée dans un espace de stockage privé (Supabase, Zurich). Vous seul pouvez la voir : vos amis n'y ont jamais accès. Vous pouvez la retirer à tout moment ; elle est supprimée avec votre compte.</p>
 <p><strong>Aucune publicité, aucun traceur publicitaire, aucune revente de données.</strong> L'application n'utilise <strong>aucun outil d'analyse d'un tiers</strong> (pas de Google Analytics, pas de Facebook, pas d'identifiant publicitaire).</p>
@@ -130,12 +131,12 @@ Contact pour toute question sur vos données : <strong>hello@rinkvia.com</strong
 <h2>3. Qui peut voir vos données ?</h2>
 <ul>
 <li><strong>Par défaut, vous seul.</strong> Vos matchs, votre profil, vos badges et vos statistiques sont privés : la base de données refuse techniquement leur lecture par tout autre utilisateur (règles de sécurité au niveau de chaque ligne).</li>
-<li><strong>Vos amis, uniquement si vous les acceptez.</strong> Une personne qui connaît votre pseudo peut vous envoyer une demande d'ami ; elle ne voit rien de votre passeport tant que vous n'avez pas accepté. Une fois la demande acceptée, vos amis voient votre pseudo et nom affiché, vos timbres, votre carte, vos badges (et votre numéro de membre fondateur si vous en avez un), vos statistiques et la liste de vos matchs (patinoire, date, équipes, score, prolongation / tirs au but). <strong>Ils ne voient jamais</strong> vos notes personnelles, votre moyen de transport, vos photos ni votre adresse e-mail. Vous pouvez à tout moment retirer un ami ou bloquer une personne : elle ne voit alors plus rien et ne peut plus vous envoyer de demande (elle n'en est pas avertie). Vous pouvez aussi <strong>signaler</strong> une personne (pseudo inapproprié, harcèlement, spam) : elle est bloquée immédiatement et le signalement est examiné par le responsable sous 24 heures ; la personne signalée n'est pas informée de l'identité de l'auteur du signalement. <strong>Lien d'invitation :</strong> si vous partagez votre lien « Inviter un ami », la personne qui l'ouvre devient directement votre ami ; vous pouvez créer un nouveau lien à tout moment, l'ancien ne marche alors plus.</li>
-<li><strong>Le fil « Dans les tribunes ».</strong> Sur l'accueil, vos amis voient vos check-ins <strong>vérifiés sur place</strong> (patinoire et date) et les badges qu'ils ont débloqués, ainsi que les soirées où vous étiez à la même patinoire le même jour. Ils peuvent y mettre un cœur ; vous voyez le nombre de cœurs. Les souvenirs ajoutés après coup, vos notes, vos photos et vos scores n'y apparaissent jamais. Vous pouvez désactiver « Montrer mon activité à mes amis » dans « Mes amis » : plus rien de vous n'apparaît alors dans leur fil.</li>
+<li><strong>Vos amis, uniquement si vous les acceptez.</strong> Une personne qui connaît votre pseudo peut vous envoyer une demande d'ami ; elle ne voit que votre @pseudo, et rien de votre passeport tant que vous n'avez pas accepté. Une fois la demande acceptée, vos amis voient votre @pseudo (jamais votre nom), vos timbres, votre carte, vos badges (et votre numéro de membre fondateur si vous en avez un), vos statistiques et la liste de vos matchs (patinoire, date, équipes, score, prolongation / tirs au but). <strong>Ils ne voient jamais</strong> vos notes personnelles, votre moyen de transport, vos photos ni votre adresse e-mail. Vous pouvez à tout moment retirer un ami ou bloquer une personne : elle ne voit alors plus rien et ne peut plus vous envoyer de demande (elle n'en est pas avertie). Vous pouvez aussi <strong>signaler</strong> une personne (pseudo inapproprié, harcèlement, spam) : elle est bloquée immédiatement et le signalement est examiné par le responsable sous 24 heures ; la personne signalée n'est pas informée de l'identité de l'auteur du signalement. <strong>Lien d'invitation :</strong> si vous partagez votre lien « Inviter un ami », la personne qui l'ouvre devient directement votre ami ; vous pouvez créer un nouveau lien à tout moment, l'ancien ne marche alors plus.</li>
+<li><strong>Le fil « Dans les tribunes ».</strong> Sur l'accueil, vos amis voient vos check-ins <strong>vérifiés sur place</strong> (patinoire et date) et les badges qu'ils ont débloqués, ainsi que les soirées où vous étiez à la même patinoire le même jour. Ils peuvent y mettre un cœur ; vous voyez le nombre de cœurs. Les souvenirs ajoutés après coup, vos notes, vos photos et vos scores n'y apparaissent jamais. Vous pouvez désactiver « Montrer mon activité à mes amis » dans Profil &gt; Compte et réglages &gt; Confidentialité : plus rien de vous n'apparaît alors dans leur fil.</li>
 <li><strong>Ce que vous partagez vous-même :</strong> l'image « My Swiss Ice Tour » est créée sur votre téléphone et n'est envoyée qu'aux personnes ou applications que vous choisissez.</li>
 <li><strong>Nos prestataires techniques</strong> (sous-traitants), uniquement pour faire fonctionner le service :</li>
 <li><strong>Supabase Inc.</strong> — hébergement de la base de données et des comptes. Les données sont hébergées <strong>en Suisse (centre de données de Zurich, région eu-central-2)</strong>.</li>
-<li><strong>Apple Inc.</strong> — si vous choisissez « Se connecter avec Apple ».</li>
+<li><strong>Apple Inc.</strong> — si vous choisissez « Se connecter avec Apple » (seule votre adresse e-mail est demandée, jamais votre nom).</li>
 <li><strong>Expo (650 Industries, Inc.)</strong>, <strong>Apple Inc.</strong> et <strong>Google LLC</strong> — acheminement des notifications d'amis (adresse de notification du téléphone et texte du message), seulement si vous les autorisez (à partir de la version 1.0.4).</li>
 <li>Les e-mails de confirmation de compte et de réinitialisation du mot de passe sont envoyés par Supabase et, prochainement, depuis l'adresse noreply@rinkvia.com hébergée par <strong>Infomaniak Network SA</strong> (Suisse).</li>
 <li>Nous ne communiquons jamais vos données à des clubs, ligues, sponsors ou annonceurs.</li>
@@ -145,7 +146,7 @@ Contact pour toute question sur vos données : <strong>hello@rinkvia.com</strong
 <h2>5. Combien de temps gardons-nous vos données ?</h2>
 <ul>
 <li>Tant que votre compte existe.</li>
-<li><strong>Suppression du compte :</strong> depuis l'application (Profil &gt; Mon compte &gt; Supprimer mon compte). Votre compte, votre profil, vos matchs, vos badges, vos amis, votre code d'invitation, vos matchs prévus, les adresses de notification de vos téléphones, vos signalements et les jours d'ouverture de l'app sont alors <strong>effacés définitivement et immédiatement</strong> de la base de données.</li>
+<li><strong>Suppression du compte :</strong> depuis l'application (Profil &gt; Compte et réglages &gt; Supprimer mon compte). Votre compte, votre profil, vos matchs, vos badges, vos amis, votre code d'invitation, vos matchs prévus, les adresses de notification de vos téléphones, vos signalements et les jours d'ouverture de l'app sont alors <strong>effacés définitivement et immédiatement</strong> de la base de données.</li>
 <li>Les sauvegardes techniques de notre hébergeur peuvent conserver une copie pendant une durée limitée avant d'être écrasées.</li>
 </ul>
 <h2>6. Données gardées sur votre téléphone</h2>
@@ -153,7 +154,7 @@ Contact pour toute question sur vos données : <strong>hello@rinkvia.com</strong
 <p>Les rappels de vos matchs prévus sont programmés sur votre téléphone et <strong>supprimés à la déconnexion</strong>, comme l'adresse de notification de ce téléphone.</p>
 <h2>7. Vos droits</h2>
 <p>Vous pouvez à tout moment :
-- <strong>accéder à vos données et les récupérer</strong> : Profil &gt; Mon compte &gt; Exporter mes données (fichier complet) ;
+- <strong>accéder à vos données et les récupérer</strong> : Profil &gt; Compte et réglages &gt; Mes données &gt; Exporter mes données (fichier complet) ;
 - <strong>les corriger</strong> : modifier votre profil ou vos matchs dans l'application ;
 - <strong>les effacer</strong> : supprimer votre compte depuis l'application ;
 - <strong>nous poser une question ou vous opposer à un traitement</strong> : hello@rinkvia.com — réponse dans un délai de 30 jours.</p>

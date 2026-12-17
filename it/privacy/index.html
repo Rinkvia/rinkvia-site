@@ -19,7 +19,7 @@
 </header>
 <main class="legal"><h1>Informativa sulla privacy — Rinkvia</h1>
 <p><em>In caso di divergenza fa fede la versione francese.</em></p>
-<p>Ultimo aggiornamento: 6 dicembre 2026</p>
+<p>Ultimo aggiornamento: 17 dicembre 2026</p>
 <h2>1. Chi è responsabile dei tuoi dati?</h2>
 <p>Il titolare del trattamento è <strong>Ronisan Gnanendiran</strong>, Route de la Plaine 99, 1283 La Plaine (GE), Svizzera («Rinkvia», «noi»).
 Contatto per qualsiasi domanda sui tuoi dati: <strong>hello@rinkvia.com</strong>.</p>
@@ -46,14 +46,14 @@ Contatto per qualsiasi domanda sui tuoi dati: <strong>hello@rinkvia.com</strong>
 <td>Sì, se accedi tramite e-mail</td>
 </tr>
 <tr>
-<td>Nome utente e nome visualizzato</td>
+<td>Nome utente (i tuoi amici vedono solo il tuo @nome utente, mai il tuo nome)</td>
 <td>Personalizzare il tuo passaporto</td>
 <td>No</td>
 </tr>
 <tr>
 <td>Lingua dell'applicazione</td>
 <td>Mostrare l'app nella tua lingua</td>
-<td>Automatico</td>
+<td>Automatico (quella del telefono), oppure scelta in Account e impostazioni &gt; Lingua; questa scelta resta sul tuo telefono</td>
 </tr>
 <tr>
 <td>Le partite che registri: pista, data, squadre, risultato, supplementari / rigori, mezzo di trasporto, nota personale</td>
@@ -117,13 +117,14 @@ Contatto per qualsiasi domanda sui tuoi dati: <strong>hello@rinkvia.com</strong>
 </tr>
 <tr>
 <td>L'indirizzo di notifica del tuo telefono (fornito da Apple o Google, tramite Expo), iPhone o Android, e la lingua dell'app (dalla versione 1.0.4)</td>
-<td>Avvisarti di una richiesta di amicizia, di una richiesta accettata o di un amico che va alla tua stessa partita</td>
+<td>Avvisarti di una richiesta di amicizia, di una richiesta accettata, di un amico che va alla tua stessa partita o del check-in di un amico verificato sul posto</td>
 <td>No (solo se autorizzi le notifiche). Rimosso alla disconnessione e con il tuo account</td>
 </tr>
 </tbody>
 </table>
 <p><strong>La tua posizione (solo se la autorizzi):</strong> quando tocchi «Trova la mia pista» o fai un check-in per una partita del giorno, l'applicazione chiede <strong>una sola volta</strong> la posizione del tuo telefono. Serve unicamente a trovare la pista più vicina e a confermare che sei sul posto («verificato sul posto»): il server calcola la distanza dalla pista e poi <strong>dimentica immediatamente le coordinate</strong>. Con la tua partita viene registrato solo il risultato (verificato: sì o no). Nessun tracciamento, mai in background, nessuna posizione registrata. Se rifiuti, tutto funziona: la partita viene registrata come ricordo.</p>
 <p><strong>Notifiche e calendario (dalla versione 1.0.4, solo se le autorizzi):</strong> i promemoria delle tue partite (il giorno prima alle 18, 2 ore prima della partita, il giorno dopo se non hai fatto il check-in) sono programmati <strong>sul tuo telefono</strong>: per questo non viene inviato nulla. Le notifiche degli amici (richiesta ricevuta, richiesta accettata, un amico va alla stessa partita) sono inviate dal nostro server tramite il servizio di notifiche di Expo, poi da Apple o Google; contengono solo un nome utente e, per una partita, una pista e una data. I tuoi amici vedono una partita prevista solo se la lasci «Visibile ai miei amici» e se «Mostra la mia attività ai miei amici» è attivo. «Aggiungi al mio calendario» apre la finestra del tuo telefono, già compilata: <strong>Rinkvia non legge mai il tuo calendario</strong>. Puoi disattivare le notifiche in qualsiasi momento nelle impostazioni del telefono.</p>
+<p><strong>Quando un amico timbra una pista:</strong> quando il check-in di uno dei tuoi amici è verificato sul posto, il nostro server ti invia una notifica che contiene solo il suo nome utente e il nome della pista, solo se questo amico mostra la sua attività ai suoi amici, mai tra le 23 e le 8 e al massimo 5 al giorno. I tuoi amici ricevono la stessa notifica per i tuoi check-in verificati sul posto, a meno che tu non disattivi «Mostra la mia attività ai miei amici». Puoi disattivare queste notifiche in Account e impostazioni &gt; Notifiche. Per inviare una sola notifica per amico e per giorno, il server conserva per 2 giorni al massimo la traccia dell'invio (chi, a chi, quale giorno), poi la cancella.</p>
 <p><strong>Non raccogliamo:</strong> posizioni registrate né cronologia dei tuoi spostamenti (il percorso «Andarci» è calcolato da Apple Mappe o Google Maps), i tuoi contatti, né dati di pagamento.</p>
 <p><strong>Le foto delle tue partite (solo se ne aggiungi):</strong> una foto per partita, scelta o scattata da te, ridotta e compressa sul tuo telefono, poi conservata in uno spazio di archiviazione privato (Supabase, Zurigo). Solo tu puoi vederla: i tuoi amici non vi hanno mai accesso. Puoi rimuoverla in qualsiasi momento; viene cancellata insieme al tuo account.</p>
 <p><strong>Nessuna pubblicità, nessun tracker pubblicitario, nessuna rivendita di dati.</strong> L'applicazione non utilizza <strong>alcuno strumento di analisi di terzi</strong> (niente Google Analytics, niente Facebook, nessun identificativo pubblicitario).</p>
@@ -131,12 +132,12 @@ Contatto per qualsiasi domanda sui tuoi dati: <strong>hello@rinkvia.com</strong>
 <h2>3. Chi può vedere i tuoi dati?</h2>
 <ul>
 <li><strong>Per impostazione predefinita, solo tu.</strong> Le tue partite, il tuo profilo, i tuoi badge e le tue statistiche sono privati: il database ne rifiuta tecnicamente la lettura da parte di qualsiasi altro utente (regole di sicurezza a livello di ogni riga).</li>
-<li><strong>I tuoi amici, solo se li accetti.</strong> Una persona che conosce il tuo nome utente può inviarti una richiesta di amicizia; non vede nulla del tuo passaporto finché non l'hai accettata. Una volta accettata la richiesta, i tuoi amici vedono il tuo nome utente e il nome visualizzato, i tuoi francobolli, la tua mappa, i tuoi badge (e il tuo numero di membro fondatore, se ne hai uno), le tue statistiche e l'elenco delle tue partite (pista, data, squadre, risultato, supplementari / rigori). <strong>Non vedono mai</strong> le tue note personali, il tuo mezzo di trasporto, le tue foto né il tuo indirizzo e-mail. Puoi in qualsiasi momento rimuovere un amico o bloccare una persona: da quel momento non vede più nulla e non può più inviarti richieste (non ne viene avvisata). Puoi anche <strong>segnalare</strong> una persona (nome utente inappropriato, molestie, spam): viene bloccata immediatamente e la segnalazione viene esaminata dal titolare entro 24 ore; la persona segnalata non viene informata dell'identità di chi l'ha segnalata. <strong>Link di invito:</strong> se condividi il tuo link «Invita un amico», chi lo apre diventa direttamente tuo amico; puoi creare un nuovo link in qualsiasi momento, e quello vecchio smette di funzionare.</li>
-<li><strong>Il feed «In tribuna».</strong> Nella Home, i tuoi amici vedono i tuoi check-in <strong>verificati sul posto</strong> (pista e data) e i badge che hai sbloccato, oltre alle serate in cui eravate sulla stessa pista lo stesso giorno. Possono mettere un cuore; tu vedi il numero di cuori. I ricordi aggiunti in seguito, le tue note, le tue foto e i tuoi risultati non vi compaiono mai. Puoi disattivare «Mostra la mia attività ai miei amici» in «I miei amici»: da quel momento nulla di te compare più nel loro feed.</li>
+<li><strong>I tuoi amici, solo se li accetti.</strong> Una persona che conosce il tuo nome utente può inviarti una richiesta di amicizia; vede solo il tuo @nome utente, e nulla del tuo passaporto finché non l'hai accettata. Una volta accettata la richiesta, i tuoi amici vedono il tuo @nome utente (mai il tuo nome), i tuoi francobolli, la tua mappa, i tuoi badge (e il tuo numero di membro fondatore, se ne hai uno), le tue statistiche e l'elenco delle tue partite (pista, data, squadre, risultato, supplementari / rigori). <strong>Non vedono mai</strong> le tue note personali, il tuo mezzo di trasporto, le tue foto né il tuo indirizzo e-mail. Puoi in qualsiasi momento rimuovere un amico o bloccare una persona: da quel momento non vede più nulla e non può più inviarti richieste (non ne viene avvisata). Puoi anche <strong>segnalare</strong> una persona (nome utente inappropriato, molestie, spam): viene bloccata immediatamente e la segnalazione viene esaminata dal titolare entro 24 ore; la persona segnalata non viene informata dell'identità di chi l'ha segnalata. <strong>Link di invito:</strong> se condividi il tuo link «Invita un amico», chi lo apre diventa direttamente tuo amico; puoi creare un nuovo link in qualsiasi momento, e quello vecchio smette di funzionare.</li>
+<li><strong>Il feed «In tribuna».</strong> Nella Home, i tuoi amici vedono i tuoi check-in <strong>verificati sul posto</strong> (pista e data) e i badge che hai sbloccato, oltre alle serate in cui eravate sulla stessa pista lo stesso giorno. Possono mettere un cuore; tu vedi il numero di cuori. I ricordi aggiunti in seguito, le tue note, le tue foto e i tuoi risultati non vi compaiono mai. Puoi disattivare «Mostra la mia attività ai miei amici» in Profilo &gt; Account e impostazioni &gt; Privacy: da quel momento nulla di te compare più nel loro feed.</li>
 <li><strong>Ciò che condividi tu stesso:</strong> l'immagine «My Swiss Ice Tour» viene creata sul tuo telefono e inviata solo alle persone o alle applicazioni che scegli.</li>
 <li><strong>I nostri fornitori tecnici</strong> (responsabili del trattamento), solo per far funzionare il servizio:</li>
 <li><strong>Supabase Inc.</strong> — hosting del database e degli account. I dati sono ospitati <strong>in Svizzera (centro dati di Zurigo, regione eu-central-2)</strong>.</li>
-<li><strong>Apple Inc.</strong> — se scegli «Accedi con Apple».</li>
+<li><strong>Apple Inc.</strong> — se scegli «Accedi con Apple» (viene chiesto solo il tuo indirizzo e-mail, mai il tuo nome).</li>
 <li><strong>Expo (650 Industries, Inc.)</strong>, <strong>Apple Inc.</strong> e <strong>Google LLC</strong> — consegna delle notifiche degli amici (indirizzo di notifica del telefono e testo del messaggio), solo se le autorizzi (dalla versione 1.0.4).</li>
 <li>Le e-mail di conferma dell'account e di reimpostazione della password sono inviate da Supabase e, prossimamente, dall'indirizzo noreply@rinkvia.com ospitato da <strong>Infomaniak Network SA</strong> (Svizzera).</li>
 <li>Non comunichiamo mai i tuoi dati a squadre, leghe, sponsor o inserzionisti.</li>
@@ -146,7 +147,7 @@ Contatto per qualsiasi domanda sui tuoi dati: <strong>hello@rinkvia.com</strong>
 <h2>5. Per quanto tempo conserviamo i tuoi dati?</h2>
 <ul>
 <li>Finché il tuo account esiste.</li>
-<li><strong>Cancellazione dell'account:</strong> dall'applicazione (Profilo &gt; Il mio account &gt; Elimina il mio account). Il tuo account, il tuo profilo, le tue partite, i tuoi badge, i tuoi amici, il tuo codice di invito, le tue partite previste, gli indirizzi di notifica dei tuoi telefoni, le tue segnalazioni e i giorni di apertura dell'app vengono allora <strong>cancellati definitivamente e immediatamente</strong> dal database.</li>
+<li><strong>Cancellazione dell'account:</strong> dall'applicazione (Profilo &gt; Account e impostazioni &gt; Elimina il mio account). Il tuo account, il tuo profilo, le tue partite, i tuoi badge, i tuoi amici, il tuo codice di invito, le tue partite previste, gli indirizzi di notifica dei tuoi telefoni, le tue segnalazioni e i giorni di apertura dell'app vengono allora <strong>cancellati definitivamente e immediatamente</strong> dal database.</li>
 <li>I backup tecnici del nostro fornitore di hosting possono conservarne una copia per un periodo limitato prima di essere sovrascritti.</li>
 </ul>
 <h2>6. Dati conservati sul tuo telefono</h2>
@@ -154,7 +155,7 @@ Contatto per qualsiasi domanda sui tuoi dati: <strong>hello@rinkvia.com</strong>
 <p>I promemoria delle tue partite previste sono programmati sul tuo telefono e <strong>rimossi alla disconnessione</strong>, come l'indirizzo di notifica di questo telefono.</p>
 <h2>7. I tuoi diritti</h2>
 <p>Puoi in qualsiasi momento:
-- <strong>accedere ai tuoi dati e recuperarli</strong>: Profilo &gt; Il mio account &gt; Esporta i miei dati (file completo);
+- <strong>accedere ai tuoi dati e recuperarli</strong>: Profilo &gt; Account e impostazioni &gt; I miei dati &gt; Esporta i miei dati (file completo);
 - <strong>correggerli</strong>: modificare il tuo profilo o le tue partite nell'applicazione;
 - <strong>cancellarli</strong>: eliminare il tuo account dall'applicazione;
 - <strong>farci una domanda od opporti a un trattamento</strong>: hello@rinkvia.com — risposta entro 30 giorni.</p>

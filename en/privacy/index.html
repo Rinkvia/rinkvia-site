@@ -19,7 +19,7 @@
 </header>
 <main class="legal"><h1>Privacy policy — Rinkvia</h1>
 <p><em>In case of discrepancy, the French version prevails.</em></p>
-<p>Last updated: 6 December 2026</p>
+<p>Last updated: 17 December 2026</p>
 <h2>1. Who is responsible for your data?</h2>
 <p>The controller is <strong>Ronisan Gnanendiran</strong>, Route de la Plaine 99, 1283 La Plaine (GE), Switzerland ("Rinkvia", "we").
 Contact for any question about your data: <strong>hello@rinkvia.com</strong>.</p>
@@ -46,14 +46,14 @@ Contact for any question about your data: <strong>hello@rinkvia.com</strong>.</p
 <td>Yes, if signing in by e-mail</td>
 </tr>
 <tr>
-<td>Username and display name</td>
+<td>Username (your friends only see your @username, never your name)</td>
 <td>Personalise your passport</td>
 <td>No</td>
 </tr>
 <tr>
 <td>App language</td>
 <td>Show the app in your language</td>
-<td>Automatic</td>
+<td>Automatic (your phone's), or chosen in Account and settings &gt; Language; this choice stays on your phone</td>
 </tr>
 <tr>
 <td>Your recorded games: rink, date, teams, score, overtime / shoot-out, means of transport, personal note</td>
@@ -117,13 +117,14 @@ Contact for any question about your data: <strong>hello@rinkvia.com</strong>.</p
 </tr>
 <tr>
 <td>Your phone's notification address (provided by Apple or Google, via Expo), iPhone or Android, and the app language (from version 1.0.4)</td>
-<td>Telling you about a friend request, an accepted request or a friend going to the same game as you</td>
+<td>Telling you about a friend request, an accepted request, a friend going to the same game as you or a friend verified on site at a rink</td>
 <td>No (only if you allow notifications). Removed when you sign out and with your account</td>
 </tr>
 </tbody>
 </table>
 <p><strong>Your location (only if you allow it):</strong> when you tap "Find my rink" or check in for a game taking place that day, the application asks <strong>once</strong> for your phone's location. It is used only to find the nearest rink and to confirm that you are there ("Verified on site"): the server calculates the distance to the rink and then <strong>immediately forgets the coordinates</strong>. Only the result (verified: yes or no) is stored with your game. No tracking, never in the background, no location ever stored. If you refuse, everything still works: the game is recorded as a memory.</p>
 <p><strong>Notifications and calendar (from version 1.0.4, only if you allow them):</strong> the reminders of your games (the day before at 6 pm, 2 hours before the game, the next day if you did not check in) are scheduled <strong>on your phone</strong>: nothing is sent for them. Friend notifications (request received, request accepted, a friend going to the same game) are sent by our server through Expo's notification service, then by Apple or Google; they only contain a username and, for a game, a rink and a date. Your friends only see a planned game if you leave it "Visible to my friends" and "Show my activity to my friends" is on. "Add to my calendar" opens your phone's own window, already filled in: <strong>Rinkvia never reads your calendar</strong>. You can turn notifications off at any time in your phone's settings.</p>
+<p><strong>When a friend stamps a rink:</strong> when the check-in of one of your friends is verified on site, our server sends you a notification that only contains their username and the name of the rink, only if that friend shows their activity to their friends, never between 11 pm and 8 am and at most 5 a day. Your friends get the same notification for your check-ins verified on site, unless you turn off "Show my activity to my friends". You can turn these notifications off in Account and settings &gt; Notifications. To send only one notification per friend and per day, the server keeps a record of the sending (who, to whom, which day) for 2 days at most, then erases it.</p>
 <p><strong>We do not collect:</strong> any stored location or history of your movements (the "Get there" route is calculated by Apple Maps or Google Maps), your contacts, or payment data.</p>
 <p><strong>Your game photos (only if you add any):</strong> one photo per game, chosen or taken by you, resized and compressed on your phone, then kept in a private storage space (Supabase, Zurich). Only you can see it: your friends never have access to it. You can remove it at any time; it is deleted together with your account.</p>
 <p><strong>No advertising, no advertising trackers, no resale of data.</strong> The application uses <strong>no third-party analytics tool</strong> (no Google Analytics, no Facebook, no advertising identifier).</p>
@@ -131,12 +132,12 @@ Contact for any question about your data: <strong>hello@rinkvia.com</strong>.</p
 <h2>3. Who can see your data?</h2>
 <ul>
 <li><strong>By default, only you.</strong> Your games, your profile, your badges and your statistics are private: the database technically refuses to let any other user read them (security rules applied to each row).</li>
-<li><strong>Your friends, only if you accept them.</strong> A person who knows your username can send you a friend request; they see nothing of your passport until you have accepted. Once the request is accepted, your friends see your username and display name, your stamps, your map, your badges (and your founding member number, if you have one), your statistics and the list of your games (rink, date, teams, score, overtime / shoot-out). <strong>They never see</strong> your personal notes, your means of transport, your photos or your e-mail address. You can remove a friend or block a person at any time: they then no longer see anything and can no longer send you requests (they are not notified). You can also <strong>report</strong> a person (inappropriate username, harassment, spam): they are blocked immediately and the report is reviewed by the controller within 24 hours; the reported person is not told who made the report. <strong>Invitation link:</strong> if you share your "Invite a friend" link, the person who opens it becomes your friend directly; you can create a new link at any time, and the old one then stops working.</li>
-<li><strong>The "In the stands" feed.</strong> On the home screen, your friends see your check-ins <strong>verified on site</strong> (rink and date) and the badges you have unlocked, as well as the evenings when you were at the same rink on the same day. They can give them a heart; you see the number of hearts. Memories added afterwards, your notes, your photos and your scores never appear there. You can turn off "Show my activity to my friends" in "My friends": nothing about you then appears in their feed.</li>
+<li><strong>Your friends, only if you accept them.</strong> A person who knows your username can send you a friend request; they only see your @username, and nothing of your passport until you have accepted. Once the request is accepted, your friends see your @username (never your name), your stamps, your map, your badges (and your founding member number, if you have one), your statistics and the list of your games (rink, date, teams, score, overtime / shoot-out). <strong>They never see</strong> your personal notes, your means of transport, your photos or your e-mail address. You can remove a friend or block a person at any time: they then no longer see anything and can no longer send you requests (they are not notified). You can also <strong>report</strong> a person (inappropriate username, harassment, spam): they are blocked immediately and the report is reviewed by the controller within 24 hours; the reported person is not told who made the report. <strong>Invitation link:</strong> if you share your "Invite a friend" link, the person who opens it becomes your friend directly; you can create a new link at any time, and the old one then stops working.</li>
+<li><strong>The "In the stands" feed.</strong> On the home screen, your friends see your check-ins <strong>verified on site</strong> (rink and date) and the badges you have unlocked, as well as the evenings when you were at the same rink on the same day. They can give them a heart; you see the number of hearts. Memories added afterwards, your notes, your photos and your scores never appear there. You can turn off "Show my activity to my friends" in Profile &gt; Account and settings &gt; Privacy: nothing about you then appears in their feed.</li>
 <li><strong>What you share yourself:</strong> the "My Swiss Ice Tour" image is created on your phone and is sent only to the people or apps you choose.</li>
 <li><strong>Our technical service providers</strong> (processors), only to run the service:</li>
 <li><strong>Supabase Inc.</strong> — hosting of the database and accounts. The data is hosted <strong>in Switzerland (Zurich data centre, region eu-central-2)</strong>.</li>
-<li><strong>Apple Inc.</strong> — if you choose "Sign in with Apple".</li>
+<li><strong>Apple Inc.</strong> — if you choose "Sign in with Apple" (only your e-mail address is asked for, never your name).</li>
 <li><strong>Expo (650 Industries, Inc.)</strong>, <strong>Apple Inc.</strong> and <strong>Google LLC</strong> — delivery of friend notifications (the phone's notification address and the message text), only if you allow them (from version 1.0.4).</li>
 <li>Account confirmation and password reset e-mails are sent by Supabase and, soon, from the address noreply@rinkvia.com hosted by <strong>Infomaniak Network SA</strong> (Switzerland).</li>
 <li>We never disclose your data to clubs, leagues, sponsors or advertisers.</li>
@@ -146,7 +147,7 @@ Contact for any question about your data: <strong>hello@rinkvia.com</strong>.</p
 <h2>5. How long do we keep your data?</h2>
 <ul>
 <li>As long as your account exists.</li>
-<li><strong>Account deletion:</strong> from the application (Profile &gt; My account &gt; Delete my account). Your account, your profile, your games, your badges, your friends, your invitation code, your planned games, your phones' notification addresses, your reports and the days on which you opened the app are then <strong>permanently and immediately erased</strong> from the database.</li>
+<li><strong>Account deletion:</strong> from the application (Profile &gt; Account and settings &gt; Delete my account). Your account, your profile, your games, your badges, your friends, your invitation code, your planned games, your phones' notification addresses, your reports and the days on which you opened the app are then <strong>permanently and immediately erased</strong> from the database.</li>
 <li>Our hosting provider's technical backups may keep a copy for a limited period before being overwritten.</li>
 </ul>
 <h2>6. Data kept on your phone</h2>
@@ -154,7 +155,7 @@ Contact for any question about your data: <strong>hello@rinkvia.com</strong>.</p
 <p>The reminders of your planned games are scheduled on your phone and <strong>removed when you sign out</strong>, like this phone's notification address.</p>
 <h2>7. Your rights</h2>
 <p>At any time, you can:
-- <strong>access your data and retrieve it</strong>: Profile &gt; My account &gt; Export my data (complete file);
+- <strong>access your data and retrieve it</strong>: Profile &gt; Account and settings &gt; My data &gt; Export my data (complete file);
 - <strong>correct it</strong>: edit your profile or your games in the application;
 - <strong>erase it</strong>: delete your account from the application;
 - <strong>ask us a question or object to processing</strong>: hello@rinkvia.com — reply within 30 days.</p>
