@@ -25,7 +25,7 @@
   <img class="wordmark" src="/assets/rinkvia-wordmark.svg" alt="Rinkvia">
   <p class="kicker">Explore. Collect. Remember.</p>
   <h1 data-i18n="title">Un ami t’invite sur Rinkvia</h1>
-  <p data-i18n="body">Ouvre l’invitation dans l’app : vous serez amis en un tap et tu verras ses timbres, ses badges et ses matchs.</p>
+  <p data-i18n="body">Ouvre l’invitation dans l’app : vous serez amis en un tap et tu verras ses timbres, ses trophées et ses matchs.</p>
   <a class="btn" id="open" href="#" data-i18n="open">Ouvrir dans Rinkvia</a>
   <a class="btn quiet" id="store" href="/" data-i18n="get">Je n’ai pas encore l’app</a>
   <p class="muted" style="font-size:14px" data-i18n="later">Après l’installation, reviens sur ce lien et touche « Ouvrir dans Rinkvia ».</p>
@@ -45,11 +45,11 @@
   if (/Android/.test(ua) && ANDROID) store.href = ANDROID;
   var lang = (navigator.language || 'fr').slice(0, 2);
   var T = {
-    en: { title: 'A friend invites you to Rinkvia', body: 'Open the invitation in the app: you become friends in one tap and see their stamps, badges and games.',
+    en: { title: 'A friend invites you to Rinkvia', body: 'Open the invitation in the app: you become friends in one tap and see their stamps, trophies and games.',
           open: 'Open in Rinkvia', get: 'I don’t have the app yet', later: 'After installing, come back to this link and tap “Open in Rinkvia”.' },
     de: { title: 'Ein Freund lädt dich zu Rinkvia ein', body: 'Öffne die Einladung in der App: ihr seid mit einem Tipp befreundet und du siehst seine Marken, Abzeichen und Spiele.',
           open: 'In Rinkvia öffnen', get: 'Ich habe die App noch nicht', later: 'Komm nach der Installation auf diesen Link zurück und tippe auf „In Rinkvia öffnen“.' },
-    it: { title: 'Un amico ti invita su Rinkvia', body: 'Apri l’invito nell’app: diventerete amici con un tocco e vedrai i suoi francobolli, i suoi badge e le sue partite.',
+    it: { title: 'Un amico ti invita su Rinkvia', body: 'Apri l’invito nell’app: diventerete amici con un tocco e vedrai i suoi francobolli, i suoi trofei e le sue partite.',
           open: 'Apri in Rinkvia', get: 'Non ho ancora l’app', later: 'Dopo l’installazione, torna su questo link e tocca «Apri in Rinkvia».' }
   }[lang];
   if (T) { document.documentElement.lang = lang; document.querySelectorAll('[data-i18n]').forEach(function (e) { e.textContent = T[e.getAttribute('data-i18n')]; }); }
